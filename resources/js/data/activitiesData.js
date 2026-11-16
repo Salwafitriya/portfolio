@@ -36,14 +36,14 @@ const activities = [
         category: 'IISMA Exchange',
         image: '/assets/foto/activity/iisma/iisma 5.jpg',
     },
-    {
-        id: 5,
-        title: 'Me :)',
-        caption: 'Just me in front of P.Porto',
-        date: '2024',
-        category: 'IISMA Exchange',
-        image: '/assets/foto/activity/iisma/iisma 7.jpg',
-    },
+    // {
+    //     id: 5,
+    //     title: 'Me :)',
+    //     caption: 'Just me in front of P.Porto',
+    //     date: '2024',
+    //     category: 'IISMA Exchange',
+    //     image: '/assets/foto/activity/iisma/iisma 7.jpg',
+    // },
     {
         id: 6,
         title: 'CULTURISE Cultural Day Festival',
@@ -62,14 +62,14 @@ const activities = [
         category: 'Beasiswa Unggulan',
         image: '/assets/foto/activity/beasiswa unggulan/bu 1.jpg',
     },
-    {
-        id: 8,
-        title: 'Speach from Beasiswa Unggulan Committee',
-        caption: 'How to be a good and responsible awardee',
-        date: '2024',
-        category: 'Beasiswa Unggulan',
-        image: '/assets/foto/activity/beasiswa unggulan/bu 2.jpg',
-    },
+    // {
+    //     id: 8,
+    //     title: 'Speach from Beasiswa Unggulan Committee',
+    //     caption: 'How to be a good and responsible awardee',
+    //     date: '2024',
+    //     category: 'Beasiswa Unggulan',
+    //     image: '/assets/foto/activity/beasiswa unggulan/bu 2.jpg',
+    // },
 
     // ─── GDSC (Google Developer Student Clubs) ───
     {
@@ -108,20 +108,20 @@ const activities = [
     },
     {
         id: 13,
-        title: 'Marketing and Communication Division',
-        caption: 'The core of SXC brand identity and media content',
+        title: 'Reporter',
+        caption: 'Wisuda Polines 2022',
         date: '2022',
-        category: 'StudentsxCEOs',
-        image: '/assets/foto/activity/sxc/sxc 3.jpg',
+        category: 'Dimensi',
+        image: '/assets/foto/activity/dims/livereport.png',
     },
-    {
-        id: 14,
-        title: 'Marketing and Communication Division',
-        caption: 'The core of SXC brand identity and media content',
-        date: '2022',
-        category: 'StudentsxCEOs',
-        image: '/assets/foto/activity/sxc/sxc 6.jpg',
-    },
+    // {
+    //     id: 14,
+    //     title: 'Marketing and Communication Division',
+    //     caption: 'The core of SXC brand identity and media content',
+    //     date: '2022',
+    //     category: 'StudentsxCEOs',
+    //     image: '/assets/foto/activity/sxc/sxc 6.jpg',
+    // },
 
     // ─── COMPETITION ───
     {
@@ -166,20 +166,20 @@ const activities = [
         category: 'Campus',
         image: '/assets/foto/activity/campuss/campuss 1.jpeg',
     },
-    {
-        id: 20,
-        title: 'Reporter LPM Dimensi',
-        caption: 'Worked as a reporter for LPM Dimensi, covering campus stories, conducting interviews, and documenting events through journalistic writing.',
-        date: '2024',
-        category: 'Campus',
-        image: '/assets/foto/activity/dims/dims 1.jpg',
-    },
+    // {
+    //     id: 20,
+    //     title: 'Reporter LPM Dimensi',
+    //     caption: 'Worked as a reporter for LPM Dimensi, covering campus stories, conducting interviews, and documenting events through journalistic writing.',
+    //     date: '2024',
+    //     category: 'Campus',
+    //     image: '/assets/foto/activity/dims/dims 1.jpg',
+    // },
     {
         id: 21,
         title: 'Interview with Dewan Energi Mahasiswa (DEM) Jawa Tengah',
         caption: 'Met with DEM to discuss student energy initiatives and projects.',
         date: '2023',
-        category: 'Campus',
+        category: 'Dimensi',
         image: '/assets/foto/activity/dims/dims.jpg',
     },
 ];

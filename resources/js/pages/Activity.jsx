@@ -53,7 +53,7 @@ function Activity() {
                             className="mt-3 font-editorial text-[#070D20] font-bold tracking-tight leading-[1.05]"
                             style={{ fontSize: 'clamp(2.4rem, 6vw, 4.5rem)' }}
                         >
-                            Activities <span className="italic font-normal">&amp; Memories</span>
+                            Activities <span className="italic font-normal">&amp; Gallery</span>
                         </h1>
                         <p className="mt-3 max-w-xl text-[#60687E] font-light text-base leading-relaxed">
                             A collection of moments from university activities, student organizations, and competitions I've been part of.
