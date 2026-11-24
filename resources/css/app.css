@@ -30,6 +30,12 @@
   font-family: 'Great Vibes', cursive;
 }
 
+
+
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, [data-theme="dark"], .dark *));
+
 @theme {
   --font-family-sans: 'Poppins', sans-serif;
   --font-family-serif: 'Fraunces', Georgia, serif;
@@ -41,7 +47,6 @@
   --color-pink: #F6BFD3;
   --color-sky: #BFE8EC;
 }
-@import "tailwindcss";
 
 @theme inline {
   --animate-aurora: aurora 60s linear infinite;
@@ -62,7 +67,7 @@
 
 
 
-@import "tailwindcss";
+
 
 /* Custom animation delays (these are standard CSS properties, not Tailwind-specific in v4) */
 .delay-100 { animation-delay: 0.1s; }

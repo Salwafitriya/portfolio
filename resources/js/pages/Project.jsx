@@ -18,7 +18,7 @@ function Projects() {
     return (
         <section
             id="projects"
-            className="min-h-screen bg-[#F5F1E8] text-[#141B2D]"
+            className="min-h-screen bg-[#F5F1E8] dark:bg-[#070D20] text-[#141B2D] dark:text-[#E2E8F0] transition-colors duration-300"
             style={{ fontFamily: "'Poppins', sans-serif" }}
         >
             <div className="max-w-6xl mx-auto px-4 sm:px-8 lg:px-12 py-12 pb-24">
@@ -31,19 +31,16 @@ function Projects() {
                     className="mb-10"
                 >
                     <div className="flex flex-wrap items-center gap-2 mb-2">
-                        <span className="text-xs font-mono-tag text-[#60687E]">
+                        <span className="text-xs font-mono-tag text-[#60687E] dark:text-slate-400">
                             Here's some of my
                         </span>
                     </div>
 
                     <h2
-                        className="font-sans text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#070D20] tracking-tight"
+                        className="font-sans text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#070D20] dark:text-white tracking-tight"
                     >
                         Selected Projects
                     </h2>
-
-                    {/* <p className="mt-4 max-w-2xl text-[#60687E] font-light text-base leading-relaxed">
-                        A selection of my work across data analytics, software development, and information systems.                    </p> */}
 
                     {/* Filter Bar with Editorial styling */}
                     {categories.length > 2 && (
@@ -55,8 +52,8 @@ function Projects() {
                                         key={c}
                                         onClick={() => setFilter(c)}
                                         className={`px-4 py-1.5 rounded-full text-xs font-mono-tag tracking-wider font-semibold transition-all duration-200 ${on
-                                            ? 'bg-[#070D20] text-[#FFE34F] shadow-sm'
-                                            : 'bg-white border border-[#E8E2D5] text-[#141B2D]/70 hover:border-[#070D20]/40'
+                                            ? 'bg-[#070D20] text-[#FFE34F] dark:bg-[#FFE34F] dark:text-[#070D20] shadow-sm'
+                                            : 'bg-white dark:bg-[#141B2D] border border-[#E8E2D5] dark:border-white/10 text-[#141B2D]/70 dark:text-slate-300 hover:border-[#070D20]/40'
                                             }`}
                                     >
                                         {c}

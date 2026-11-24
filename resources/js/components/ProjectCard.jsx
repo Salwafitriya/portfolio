@@ -89,7 +89,7 @@ export default function ProjectCard({ project, isFeatured = false }) {
         <Link
             id={`project-${slug}`}
             to={`/projects/${slug}`}
-            className="group flex flex-col h-full rounded-2xl bg-white border border-[#E8E2D5] p-5 shadow-sm hover:shadow-lg transition-all duration-300 focus-visible:outline-none"
+            className="group flex flex-col h-full rounded-2xl bg-white dark:bg-[#141B2D] border border-[#E8E2D5] dark:border-white/10 p-5 shadow-sm hover:shadow-lg transition-all duration-300 focus-visible:outline-none"
         >
             <div
                 className="aspect-[16/10] rounded-xl overflow-hidden flex items-center justify-center transition-colors duration-300"
@@ -106,33 +106,33 @@ export default function ProjectCard({ project, isFeatured = false }) {
                 <div>
                     <div className="flex items-center justify-between gap-2 mb-2">
                         {category && (
-                            <span className="text-[11px] font-mono-tag font-semibold text-[#070D20]/70 px-2 py-0.5 rounded bg-[#F5F1E8]">
+                            <span className="text-[11px] font-mono-tag font-semibold text-[#070D20]/70 dark:text-[#FFE34F] px-2 py-0.5 rounded bg-[#F5F1E8] dark:bg-white/10">
                                 {category}
                             </span>
                         )}
                         {year && (
-                            <span className="text-[11px] font-mono-tag text-[#60687E]">
+                            <span className="text-[11px] font-mono-tag text-[#60687E] dark:text-slate-400">
                                 {year}
                             </span>
                         )}
                     </div>
 
-                    <h3 className="font-sans text-lg sm:text-xl font-bold leading-snug text-[#070D20] group-hover:text-[#070D20] transition-colors">
+                    <h3 className="font-sans text-lg sm:text-xl font-bold leading-snug text-[#070D20] dark:text-white group-hover:text-[#be123c] dark:group-hover:text-[#FFE34F] transition-colors">
                         {title}
                     </h3>
 
                     {description && (
-                        <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[#60687E] font-light">
+                        <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[#60687E] dark:text-slate-300 font-light">
                             {description}
                         </p>
                     )}
                 </div>
 
-                <div className="mt-5 pt-3 border-t border-[#E8E2D5]/70 flex items-center justify-between gap-2">
-                    <span className="text-[11px] font-mono-tag text-[#60687E] leading-tight">
+                <div className="mt-5 pt-3 border-t border-[#E8E2D5]/70 dark:border-white/10 flex items-center justify-between gap-2">
+                    <span className="text-[11px] font-mono-tag text-[#60687E] dark:text-slate-400 leading-tight">
                         {tech.slice(0, 3).join(' · ')}
                     </span>
-                    <span className="w-8 h-8 shrink-0 rounded-full border border-[#E8E2D5] flex items-center justify-center text-[#070D20] transition-all duration-300 group-hover:bg-[#070D20] group-hover:border-[#070D20] group-hover:text-[#FFE34F] group-hover:-rotate-45">
+                    <span className="w-8 h-8 shrink-0 rounded-full border border-[#E8E2D5] dark:border-white/20 flex items-center justify-center text-[#070D20] dark:text-white transition-all duration-300 group-hover:bg-[#070D20] dark:group-hover:bg-[#FFE34F] dark:group-hover:text-[#070D20] group-hover:border-[#070D20] group-hover:text-[#FFE34F] group-hover:-rotate-45">
                         <FaArrowRight size={10} />
                     </span>
                 </div>

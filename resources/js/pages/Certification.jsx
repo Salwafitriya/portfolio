@@ -30,11 +30,11 @@ function Certification() {
     }));
 
     return (
-        <div id="certifications" className="min-h-screen pl-grid text-[#111] overflow-x-hidden" style={{ fontFamily: "'Poppins', sans-serif" }}>
+        <div id="certifications" className="min-h-screen pl-grid text-[#111] dark:text-[#E2E8F0] bg-[#F5F1E8] dark:bg-[#070D20] overflow-x-hidden transition-colors duration-300" style={{ fontFamily: "'Poppins', sans-serif" }}>
             <PlayfulStyles />
 
             {/* ── Header ── */}
-            <header className="pl-hero relative overflow-hidden border-b border-[#E8E2D5]">
+            <header className="pl-hero relative overflow-hidden border-b border-[#E8E2D5] dark:border-white/10">
                 <Cube className="absolute top-8 left-[6%] opacity-60 pl-float" size={76} />
                 <Sparkle className="absolute top-16 right-[24%] pl-float" size={24} color="#FFE34F" />
 
@@ -48,7 +48,7 @@ function Certification() {
 
 
                         <h2
-                            className="mt-4 font-sans text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#070D20] tracking-tight max-w-3xl mx-auto"
+                            className="mt-4 font-sans text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#070D20] dark:text-white tracking-tight max-w-3xl mx-auto"
                         >
                             Certifications
                         </h2>
@@ -63,7 +63,7 @@ function Certification() {
             {/* ── Sheets ── */}
             <main className="max-w-6xl mx-auto px-4 sm:px-8 lg:px-12 py-10 pb-20">
                 {visible.length === 0 ? (
-                    <p className="pl-mono text-center py-20 text-[#60687E]">Belum ada sertifikat.</p>
+                    <p className="pl-mono text-center py-20 text-[#60687E] dark:text-slate-400">Belum ada sertifikat.</p>
                 ) : (
                     <div key={filter} className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
                         {visible.map((c, i) => (
@@ -74,14 +74,14 @@ function Certification() {
                                 whileHover={{ y: -4, zIndex: 10 }}
                                 viewport={{ once: true, margin: '-40px' }}
                                 transition={{ duration: 0.45, delay: (i % 4) * 0.05 }}
-                                className="relative rounded-xl p-2.5 flex flex-col bg-white border border-[#E8E2D5] shadow-xs hover:shadow-md transition-shadow"
+                                className="relative rounded-xl p-2.5 flex flex-col bg-white dark:bg-[#141B2D] border border-[#E8E2D5] dark:border-white/10 shadow-xs hover:shadow-md transition-shadow"
                             >
                                 <Tape className="-top-2 left-1/2 -translate-x-1/2" />
 
                                 <button
                                     type="button"
                                     onClick={() => setActive(i)}
-                                    className="relative block aspect-[4/3] overflow-hidden rounded-lg bg-[#F5F1E8] cursor-zoom-in"
+                                    className="relative block aspect-[4/3] overflow-hidden rounded-lg bg-[#F5F1E8] dark:bg-white/5 cursor-zoom-in"
                                     aria-label={`Perbesar ${c.title}`}
                                 >
                                     <img
@@ -99,19 +99,19 @@ function Certification() {
 
                                 <div className="px-1 pt-2.5 pb-0.5 flex flex-col justify-between flex-1">
                                     <div>
-                                        <h3 className="font-editorial font-bold text-sm sm:text-base text-[#070D20] leading-snug line-clamp-2">{c.title}</h3>
-                                        <p className="pl-mono text-[10px] mt-1 text-[#60687E]">
+                                        <h3 className="font-editorial font-bold text-sm sm:text-base text-[#070D20] dark:text-white leading-snug line-clamp-2">{c.title}</h3>
+                                        <p className="pl-mono text-[10px] mt-1 text-[#60687E] dark:text-slate-400">
                                             {[c.issuer, c.date].filter(Boolean).join(' · ')}
                                         </p>
                                     </div>
 
                                     {c.credentialUrl && (
-                                        <div className="mt-2.5 pt-2 border-t border-[#E8E2D5]">
+                                        <div className="mt-2.5 pt-2 border-t border-[#E8E2D5] dark:border-white/10">
                                             <a
                                                 href={c.credentialUrl}
                                                 target="_blank"
                                                 rel="noopener noreferrer"
-                                                className="pl-mono inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-[#070D20] hover:text-[#070D20]/60 transition-colors"
+                                                className="pl-mono inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-[#070D20] dark:text-[#FFE34F] hover:text-[#070D20]/60 transition-colors"
                                             >
                                                 Details <FaExternalLinkAlt size={9} />
                                             </a>
