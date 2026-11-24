@@ -60,15 +60,15 @@ export default function Contact() {
         }}
       />
 
-      <div className="relative max-w-6xl mx-auto px-6 sm:px-10 lg:px-[94px] pt-24 pb-12">
+      <div className="relative max-w-6xl mx-auto px-4 sm:px-8 lg:px-12 pt-20 pb-12">
         {/* ── Heading ── */}
         <motion.div {...fade} transition={{ duration: 0.5 }}>
           <h2
-            className="mt-2 font-editorial font-bold tracking-tight max-w-3xl leading-[1.05]"
-            style={{ fontSize: 'clamp(2.4rem, 6vw, 4.5rem)' }}
+            className="mt-2 font-sans font-extrabold tracking-tight max-w-3xl leading-[1.1]"
+            style={{ fontSize: 'clamp(2.2rem, 5vw, 3.8rem)' }}
           >
             Let&apos;s build something{' '}
-            <span className="inline-block rounded-lg bg-[#FFE34F] px-3.5 py-0.5 text-[#070D20] italic font-bold align-baseline shadow-md">
+            <span className="inline-block rounded-lg bg-[#FFE34F] px-3.5 py-0.5 text-[#070D20] font-bold align-baseline shadow-md">
               together
             </span>
           </h2>

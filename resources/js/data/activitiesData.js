@@ -20,40 +20,23 @@ const activities = [
         category: 'IISMA Exchange',
         image: '/assets/foto/activity/iisma/iisma 2.jpg',
     },
-    // {
-    //     id: 3,
-    //     title: 'International Student Gathering & Exploration',
-    //     caption: 'Connecting with global scholars at the first day',
-    //     date: '2024',
-    //     category: 'IISMA Exchange',
-    //     image: '/assets/foto/activity/iisma/iisma 4.jpg',
-    // },
     {
-        id: 4,
+        id: 3,
         title: 'With Data Communication Lecturer from Polytechnic University of Porto',
         caption: 'With Data Communication Lecturer from Polytechnic University of Porto',
         date: '2024',
         category: 'IISMA Exchange',
         image: '/assets/foto/activity/iisma/iisma 5.jpg',
     },
-    // {
-    //     id: 5,
-    //     title: 'Me :)',
-    //     caption: 'Just me in front of P.Porto',
-    //     date: '2024',
-    //     category: 'IISMA Exchange',
-    //     image: '/assets/foto/activity/iisma/iisma 7.jpg',
-    // },
-    // {
-    // id: 6,
-    // title: 'CULTURISE Cultural Day Festival',
-    // caption: 'Showcasing traditional attire, foods, and performance at P.Porto with 200+ attandance',
-    // date: '2024',
-    // category: 'IISMA Exchange',
-    // image: '/assets/foto/activity/iisma/iisma 9.jpg',
-    // },
+    {
+        id: 4,
+        title: 'Presenting SIGASI at Final RISE Awards BRIDA Kota Semarang',
+        caption: 'Presenting SIGASI at Final Research and Innovation for Semarang Excellence (RISE) Award 2026 at Balai Kota Semarang ',
+        date: '2026',
+        category: 'Competition',
+        image: '/assets/foto/activity/comp/comp 2.jpeg',
+    },
 
-    // ─── BEASISWA UNGGULAN ───
     {
         id: 7,
         title: 'Beasiswa Unggulan Awardee Contract Signing',
@@ -62,16 +45,6 @@ const activities = [
         category: 'Beasiswa Unggulan',
         image: '/assets/foto/activity/beasiswa unggulan/bu 1.jpg',
     },
-    // {
-    //     id: 8,
-    //     title: 'Speach from Beasiswa Unggulan Committee',
-    //     caption: 'How to be a good and responsible awardee',
-    //     date: '2024',
-    //     category: 'Beasiswa Unggulan',
-    //     image: '/assets/foto/activity/beasiswa unggulan/bu 2.jpg',
-    // },
-
-    // ─── GDSC (Google Developer Student Clubs) ───
     {
         id: 9,
         title: 'GDSC Core Team at ShareTech with Sandika Galih',
@@ -97,7 +70,6 @@ const activities = [
         image: '/assets/foto/activity/gdsc/gdsc 4.jpg',
     },
 
-    // ─── SXC (StudentsxCEOs) ───
     {
         id: 12,
         title: 'StudentsxCEOs Semarang Batch 6',
@@ -114,16 +86,6 @@ const activities = [
         category: 'Dimensi',
         image: '/assets/foto/activity/dims/livereport.png',
     },
-    // {
-    //     id: 14,
-    //     title: 'Marketing and Communication Division',
-    //     caption: 'The core of SXC brand identity and media content',
-    //     date: '2022',
-    //     category: 'StudentsxCEOs',
-    //     image: '/assets/foto/activity/sxc/sxc 6.jpg',
-    // },
-
-    // ─── COMPETITION ───
     {
         id: 15,
         title: 'Indonesia International Invention Expo (IIIEX) 2024',
@@ -132,14 +94,7 @@ const activities = [
         category: 'Competition',
         image: '/assets/foto/activity/comp/comp 1.jpeg',
     },
-    {
-        id: 16,
-        title: 'Presenting SIGASI at Final RISE Awards BRIDA Kota Semarang',
-        caption: 'Presenting SIGASI at Final Research and Innovation for Semarang Excellence (RISE) Award 2026 at Balai Kota Semarang ',
-        date: '2026',
-        category: 'Competition',
-        image: '/assets/foto/activity/comp/comp 2.jpeg',
-    },
+
     {
         id: 17,
         title: 'Business Plan Competition Winner',
@@ -157,7 +112,6 @@ const activities = [
         image: '/assets/foto/activity/comp/comp 4.jpg',
     },
 
-    // ─── CAMPUS & DIMS ───
     {
         id: 19,
         title: 'Empowering Local Businesses Through Technology',
@@ -166,22 +120,7 @@ const activities = [
         category: 'Campus',
         image: '/assets/foto/activity/campuss/campuss 1.jpeg',
     },
-    // {
-    //     id: 20,
-    //     title: 'Reporter LPM Dimensi',
-    //     caption: 'Worked as a reporter for LPM Dimensi, covering campus stories, conducting interviews, and documenting events through journalistic writing.',
-    //     date: '2024',
-    //     category: 'Campus',
-    //     image: '/assets/foto/activity/dims/dims 1.jpg',
-    // },
-    // {
-    //     id: 21,
-    //     title: 'Interview with Dewan Energi Mahasiswa (DEM) Jawa Tengah',
-    //     caption: 'Met with DEM to discuss student energy initiatives and projects.',
-    //     date: '2023',
-    //     category: 'Dimensi',
-    //     image: '/assets/foto/activity/dims/dims.jpg',
-    // },
+
 ];
 
 export default activities;

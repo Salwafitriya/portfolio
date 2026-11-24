@@ -114,9 +114,9 @@ const About = () => {
         <div className="flex flex-col gap-4 md:gap-6 w-full max-w-[260px] mx-auto md:mx-0 md:w-[220px]">
           {/* Baris 1: Certification dump & Accenture */}
           <div className="flex gap-4 items-end">
-            <FolderFile href="#certification" line1="certification" line2="dump" />
+            <FolderFile href="#certifications" line1="certification" line2="dump" />
             <PhotoFile
-              href="#internship"
+              href="#experience"
               src="/assets/foto/ACN.jpeg"
               alt="ACN"
               label="Accenture.jpg"

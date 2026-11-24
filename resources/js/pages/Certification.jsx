@@ -30,7 +30,7 @@ function Certification() {
     }));
 
     return (
-        <div id="certification" className="min-h-screen pl-grid text-[#111] overflow-x-hidden" style={{ fontFamily: "'Poppins', sans-serif" }}>
+        <div id="certifications" className="min-h-screen pl-grid text-[#111] overflow-x-hidden" style={{ fontFamily: "'Poppins', sans-serif" }}>
             <PlayfulStyles />
 
             {/* ── Header ── */}
@@ -38,7 +38,7 @@ function Certification() {
                 <Cube className="absolute top-8 left-[6%] opacity-60 pl-float" size={76} />
                 <Sparkle className="absolute top-16 right-[24%] pl-float" size={24} color="#FFE34F" />
 
-                <div className="relative max-w-6xl mx-auto px-6 sm:px-10 lg:px-[94px] pt-12 pb-14 text-center">
+                <div className="relative max-w-6xl mx-auto px-4 sm:px-8 lg:px-12 pt-12 pb-14 text-center">
                     <motion.div
                         initial={{ opacity: 0, y: 24 }}
                         animate={{ opacity: 1, y: 0 }}
@@ -47,12 +47,11 @@ function Certification() {
                     >
 
 
-                        <h1
-                            className="mt-4 font-editorial text-[#070D20] font-bold tracking-tight leading-[1.05] max-w-3xl mx-auto"
-                            style={{ fontSize: 'clamp(2.4rem, 6vw, 4.5rem)' }}
+                        <h2
+                            className="mt-4 font-sans text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#070D20] tracking-tight max-w-3xl mx-auto"
                         >
-                            Certifi<span className="italic font-normal">cations</span>
-                        </h1>
+                            Certifications
+                        </h2>
                     </motion.div>
 
                     <div className="mt-8 flex justify-center">
@@ -62,11 +61,11 @@ function Certification() {
             </header>
 
             {/* ── Sheets ── */}
-            <main className="max-w-6xl mx-auto px-6 sm:px-10 lg:px-[94px] pb-28">
+            <main className="max-w-6xl mx-auto px-4 sm:px-8 lg:px-12 py-10 pb-20">
                 {visible.length === 0 ? (
                     <p className="pl-mono text-center py-20 text-[#60687E]">Belum ada sertifikat.</p>
                 ) : (
-                    <div key={filter} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div key={filter} className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
                         {visible.map((c, i) => (
                             <motion.article
                                 key={c.id}
@@ -74,52 +73,50 @@ function Certification() {
                                 whileInView={{ opacity: 1, y: 0 }}
                                 whileHover={{ y: -4, zIndex: 10 }}
                                 viewport={{ once: true, margin: '-40px' }}
-                                transition={{ duration: 0.45, delay: (i % 3) * 0.06 }}
-                                className="relative rounded-2xl p-4 flex flex-col bg-white border border-[#E8E2D5] shadow-sm hover:shadow-lg transition-shadow"
+                                transition={{ duration: 0.45, delay: (i % 4) * 0.05 }}
+                                className="relative rounded-xl p-2.5 flex flex-col bg-white border border-[#E8E2D5] shadow-xs hover:shadow-md transition-shadow"
                             >
                                 <Tape className="-top-2 left-1/2 -translate-x-1/2" />
 
-                                <div className="rounded-xl p-2.5 flex flex-col gap-3 flex-1 bg-[#F5F1E8]/50 border border-[#E8E2D5]/70">
-                                    <button
-                                        type="button"
-                                        onClick={() => setActive(i)}
-                                        className="relative block aspect-[4/3] overflow-hidden rounded-lg bg-white p-1.5 shadow-sm cursor-zoom-in"
-                                        aria-label={`Perbesar ${c.title}`}
-                                    >
-                                        <img
-                                            src={c.image}
-                                            alt={c.title}
-                                            loading="lazy"
-                                            className="w-full h-full object-cover rounded"
-                                        />
-                                        {c.category && (
-                                            <span className="absolute top-3 left-3 font-mono-tag text-[9px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-[#070D20] text-[#FFE34F]">
-                                                {c.category}
-                                            </span>
-                                        )}
-                                    </button>
+                                <button
+                                    type="button"
+                                    onClick={() => setActive(i)}
+                                    className="relative block aspect-[4/3] overflow-hidden rounded-lg bg-[#F5F1E8] cursor-zoom-in"
+                                    aria-label={`Perbesar ${c.title}`}
+                                >
+                                    <img
+                                        src={c.image}
+                                        alt={c.title}
+                                        loading="lazy"
+                                        className="w-full h-full object-cover block"
+                                    />
+                                    {c.category && (
+                                        <span className="absolute top-2 left-2 font-mono-tag text-[8px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded bg-[#070D20] text-[#FFE34F]">
+                                            {c.category}
+                                        </span>
+                                    )}
+                                </button>
 
-                                    <div className="px-1 flex flex-col justify-between flex-1">
-                                        <div>
-                                            <h3 className="font-editorial font-bold text-base sm:text-lg text-[#070D20] leading-snug">{c.title}</h3>
-                                            <p className="pl-mono text-[11px] mt-1 text-[#60687E]">
-                                                {[c.issuer, c.date].filter(Boolean).join(' · ')}
-                                            </p>
-                                        </div>
-
-                                        {c.credentialUrl && (
-                                            <div className="mt-4 pt-3 border-t border-[#E8E2D5]">
-                                                <a
-                                                    href={c.credentialUrl}
-                                                    target="_blank"
-                                                    rel="noopener noreferrer"
-                                                    className="pl-mono inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-[#070D20] hover:text-[#070D20]/60 transition-colors"
-                                                >
-                                                    Details <FaExternalLinkAlt size={10} />
-                                                </a>
-                                            </div>
-                                        )}
+                                <div className="px-1 pt-2.5 pb-0.5 flex flex-col justify-between flex-1">
+                                    <div>
+                                        <h3 className="font-editorial font-bold text-sm sm:text-base text-[#070D20] leading-snug line-clamp-2">{c.title}</h3>
+                                        <p className="pl-mono text-[10px] mt-1 text-[#60687E]">
+                                            {[c.issuer, c.date].filter(Boolean).join(' · ')}
+                                        </p>
                                     </div>
+
+                                    {c.credentialUrl && (
+                                        <div className="mt-2.5 pt-2 border-t border-[#E8E2D5]">
+                                            <a
+                                                href={c.credentialUrl}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="pl-mono inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-[#070D20] hover:text-[#070D20]/60 transition-colors"
+                                            >
+                                                Details <FaExternalLinkAlt size={9} />
+                                            </a>
+                                        </div>
+                                    )}
                                 </div>
                             </motion.article>
                         ))}

@@ -108,7 +108,7 @@ function Internship() {
                 <Cube className="absolute top-10 right-[8%] opacity-50 pl-float" size={72} />
                 <Sparkle className="absolute top-16 left-[45%] pl-float" size={22} color="#FFE34F" />
 
-                <div className="relative max-w-6xl mx-auto px-6 sm:px-10 lg:px-[94px] pt-12 pb-14">
+                <div className="relative max-w-6xl mx-auto px-4 sm:px-8 lg:px-12 pt-12 pb-14">
                     {/* <button
                         onClick={() => navigate('/')}
                         className="inline-flex items-center gap-2 text-xs font-mono-tag font-bold uppercase tracking-wider px-4 py-1.5 rounded-full bg-white text-[#141B2D]/80 border border-[#E8E2D5] hover:border-[#070D20] transition-colors"
@@ -129,12 +129,11 @@ function Internship() {
                             <span className="text-xs font-mono-tag text-[#60687E]">Work Experiences</span>
                         </div>
 
-                        <h1
-                            className="font-editorial text-[#070D20] font-bold tracking-tight leading-[1.05]"
-                            style={{ fontSize: 'clamp(2.4rem, 6vw, 4.5rem)' }}
+                        <h2
+                            className="font-sans text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#070D20] tracking-tight leading-[1.05]"
                         >
-                            Professional <span className="italic font-normal">Experiences</span>
-                        </h1>
+                            Professional Experiences
+                        </h2>
                     </motion.div>
 
                     {/* Filter Bar */}
@@ -160,24 +159,24 @@ function Internship() {
 
 
             {/* ── Cards ── */}
-            <main className="max-w-6xl mx-auto px-2 sm:px-10 lg:px-[94px] pb-28">
+            <main className="max-w-6xl mx-auto px-4 sm:px-8 lg:px-12 pb-20">
                 <div className="space-y-4">
                     {filteredInternships.map((intern, idx) => (
                         <motion.article
                             key={intern.id}
-                            initial={{ opacity: 0, y: 28 }}
+                            initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true, margin: '-60px' }}
-                            transition={{ duration: 0.5, delay: idx * 0.07 }}
-                            className="rounded-2xl bg-white border border-[#E8E2D5] overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+                            viewport={{ once: true, margin: '-40px' }}
+                            transition={{ duration: 0.4, delay: idx * 0.05 }}
+                            className="rounded-xl bg-white border border-[#E8E2D5] overflow-hidden shadow-sm hover:shadow-md transition-shadow"
                         >
                             {/* ── 1. Header ── */}
-                            <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 p-6 sm:p-8 pb-5 sm:pb-6">
+                            <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 p-5 sm:p-6 pb-3 sm:pb-4">
                                 <div>
-                                    <h2 className="font-editorial text-2xl sm:text-[1.75rem] font-bold text-[#070D20] leading-tight">
+                                    <h2 className="font-editorial text-xl sm:text-2xl font-bold text-[#070D20] leading-tight">
                                         {intern.company}
                                     </h2>
-                                    <p className="mt-0.5 text-sm font-medium text-[#4f67e8]">{intern.role}</p>
+                                    <p className="mt-0.5 text-xs sm:text-sm font-medium text-[#4f67e8]">{intern.role}</p>
                                     <p className="mt-1 text-xs font-mono-tag text-[#60687E] flex items-center gap-2 flex-wrap">
                                         <span className="inline-flex items-center gap-1">
                                             <FaCalendarDays size={10} className="opacity-60" />
@@ -185,17 +184,17 @@ function Internship() {
                                         </span>
                                         <span className="opacity-40">·</span>
                                         <span className="inline-flex items-center gap-1">
-                                            < FaLocationDot size={10} className="opacity-60" />
+                                            <FaLocationDot size={10} className="opacity-60" />
                                             {intern.location}
                                         </span>
                                     </p>
                                 </div>
                                 <div className="flex flex-wrap gap-1.5 sm:flex-col sm:items-end">
-                                    <span className="font-mono-tag text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-[#070D20] text-[#FFE34F] whitespace-nowrap">
+                                    <span className="font-mono-tag text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-[#070D20] text-[#FFE34F] whitespace-nowrap">
                                         {intern.badge}
                                     </span>
                                     {intern.clientProject && (
-                                        <span className="font-mono-tag text-[11px] font-semibold px-3 py-1 rounded-full bg-[#FFE34F] text-[#070D20] whitespace-nowrap">
+                                        <span className="font-mono-tag text-[10px] font-semibold px-2.5 py-0.5 rounded-full bg-[#FFE34F] text-[#070D20] whitespace-nowrap">
                                             {intern.clientProject}
                                         </span>
                                     )}
@@ -203,18 +202,17 @@ function Internship() {
                             </div>
 
                             {/* ── 2. Stats boxes ── */}
-
                             {intern.stats?.length > 0 && (
-                                <div className="mx-6 sm:mx-8 mb-6 grid grid-cols-2 gap-3">
+                                <div className="mx-5 sm:mx-6 mb-4 grid grid-cols-2 gap-2.5">
                                     {intern.stats.map((s, i) => (
                                         <div
                                             key={i}
-                                            className="rounded-xl bg-[#F5F1E8] border border-[#E8E2D5] px-4 py-3"
+                                            className="rounded-lg bg-[#F5F1E8] border border-[#E8E2D5] px-3.5 py-2"
                                         >
-                                            <p className="font-editorial font-bold text-[#070D20] text-xl sm:text-2xl leading-none">
+                                            <p className="font-editorial font-bold text-[#070D20] text-lg sm:text-xl leading-none">
                                                 {s.value}
                                             </p>
-                                            <p className="mt-1.5 text-[9px] sm:text-[10px] font-mono-tag text-[#60687E] uppercase tracking-wide">
+                                            <p className="mt-1 text-[9px] font-mono-tag text-[#60687E] uppercase tracking-wide">
                                                 {s.label}
                                             </p>
                                         </div>
@@ -222,17 +220,15 @@ function Internship() {
                                 </div>
                             )}
 
-
-
                             {/* ── 3. Key Contributions ── */}
-                            <div className="mx-6 sm:mx-8 pb-6 border-b border-[#E8E2D5]">
-                                <h3 className="font-mono-tag text-[10px] font-bold uppercase tracking-widest text-[#070D20]/60 mb-3">
+                            <div className="mx-5 sm:mx-6 pb-4 border-b border-[#E8E2D5]">
+                                <h3 className="font-mono-tag text-[10px] font-bold uppercase tracking-widest text-[#070D20]/60 mb-2">
                                     Key Contributions
                                 </h3>
-                                <ol className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-2">
+                                <ol className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1.5">
                                     {intern.highlights.map((h, i) => (
-                                        <li key={i} className="flex items-start gap-2 text-sm text-[#141B2D]/80 leading-relaxed">
-                                            <span className="font-mono-tag text-[10px] text-[#60687E] mt-0.5 shrink-0 w-4">
+                                        <li key={i} className="flex items-start gap-1.5 text-xs sm:text-sm text-[#141B2D]/80 leading-relaxed">
+                                            <span className="font-mono-tag text-[10px] text-[#60687E] mt-0.5 shrink-0 w-3.5">
                                                 {i + 1}.
                                             </span>
                                             <span>{h}</span>
@@ -242,17 +238,17 @@ function Internship() {
                             </div>
 
                             {/* ── 4. Skills & Technologies ── */}
-                            <div className="mx-6 sm:mx-8 py-6 border-b border-[#E8E2D5] grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div className="mx-5 sm:mx-6 py-4 border-b border-[#E8E2D5] grid grid-cols-1 sm:grid-cols-2 gap-4">
                                 {intern.specializedSkills?.length > 0 && (
                                     <div>
-                                        <h3 className="font-mono-tag text-[10px] font-bold uppercase tracking-widest text-[#070D20]/60 mb-3">
+                                        <h3 className="font-mono-tag text-[10px] font-bold uppercase tracking-widest text-[#070D20]/60 mb-2">
                                             Specialized Skills
                                         </h3>
-                                        <div className="flex flex-wrap gap-1.5">
+                                        <div className="flex flex-wrap gap-1">
                                             {intern.specializedSkills.map((s) => (
                                                 <span
                                                     key={s}
-                                                    className="px-2.5 py-1 rounded-md bg-[#F5F1E8] border border-[#E8E2D5] text-[11px] font-mono-tag text-[#141B2D]/80"
+                                                    className="px-2 py-0.5 rounded-md bg-[#F5F1E8] border border-[#E8E2D5] text-[10px] font-mono-tag text-[#141B2D]/80"
                                                 >
                                                     {s}
                                                 </span>
@@ -263,14 +259,14 @@ function Internship() {
 
                                 {intern.technologies?.length > 0 && (
                                     <div>
-                                        <h3 className="font-mono-tag text-[10px] font-bold uppercase tracking-widest text-[#070D20]/60 mb-3">
+                                        <h3 className="font-mono-tag text-[10px] font-bold uppercase tracking-widest text-[#070D20]/60 mb-2">
                                             Technologies
                                         </h3>
-                                        <div className="flex flex-wrap gap-1.5">
+                                        <div className="flex flex-wrap gap-1">
                                             {intern.technologies.map((t) => (
                                                 <span
                                                     key={t}
-                                                    className="px-2.5 py-1 rounded-md bg-[#070D20]/5 border border-[#070D20]/10 text-[11px] font-mono-tag text-[#141B2D]/80"
+                                                    className="px-2 py-0.5 rounded-md bg-[#070D20]/5 border border-[#070D20]/10 text-[10px] font-mono-tag text-[#141B2D]/80"
                                                 >
                                                     {t}
                                                 </span>
@@ -281,47 +277,18 @@ function Internship() {
                             </div>
 
                             {/* ── 5. Photo Strip ── */}
-                            <div className="mx-6 sm:mx-8 py-6 border-b border-[#E8E2D5]">
-                                <h3 className="font-mono-tag text-[10px] font-bold uppercase tracking-widest text-[#60687E] mb-4 flex items-center gap-1.5">
+                            <div className="mx-5 sm:mx-6 py-4">
+                                <h3 className="font-mono-tag text-[10px] font-bold uppercase tracking-widest text-[#60687E] mb-2.5 flex items-center gap-1.5">
                                     <FaImages size={11} />
                                     Internship Moments · {intern.photos.length} photo{intern.photos.length !== 1 ? 's' : ''}
                                 </h3>
-                                <PhotoStrip
-                                    photos={intern.photos}
-                                    onOpen={(url) => openLightbox(intern, url)}
-                                />
-                            </div>
-
-                            {/* ── 6. Referral Footer ── */}
-                            {/* <div className="mx-6 sm:mx-8 py-5 flex items-center justify-between gap-4">
-                                <div className="flex items-center gap-3">
-                                    <div className="w-9 h-9 rounded-full bg-[#F5F1E8] border border-[#E8E2D5] flex items-center justify-center shrink-0">
-                                        <FaCircleUser size={18} className="text-[#60687E]" />
-                                    </div>
-                                    <div>
-                                        <p className="text-sm font-semibold text-[#070D20] leading-tight">
-                                            {intern.referral ? intern.referral.name : 'Professional Reference'}
-                                        </p>
-                                        <p className="text-xs font-mono-tag text-[#60687E] mt-0.5">
-                                            {intern.referral
-                                                ? intern.referral.title
-                                                : 'Available upon request'}
-                                        </p>
-                                    </div>
+                                <div className="max-w-md sm:max-w-lg">
+                                    <PhotoStrip
+                                        photos={intern.photos}
+                                        onOpen={(url) => openLightbox(intern, url)}
+                                    />
                                 </div>
-                                {intern.referral?.contact && (
-                                    <a
-                                        href={`mailto:${intern.referral.contact}`}
-                                        className="text-[#60687E] hover:text-[#070D20] transition-colors"
-                                        aria-label="Contact referral"
-                                    >
-                                        <FaArrowUpRightFromSquare size={13} />
-                                    </a>
-                                )}
-                                {!intern.referral && (
-                                    <FaArrowUpRightFromSquare size={13} className="text-[#D0CAC0]" />
-                                )}
-                            </div> */}
+                            </div>
                         </motion.article>
                     ))}
                 </div>

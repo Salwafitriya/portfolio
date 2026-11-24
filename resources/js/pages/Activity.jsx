@@ -32,7 +32,7 @@ function Activity() {
                 <Cube className="absolute top-10 right-[8%] opacity-60 pl-float" size={80} />
                 <Sparkle className="absolute top-20 left-[48%] pl-float" size={24} color="#FFE34F" />
 
-                <div className="relative max-w-6xl mx-auto px-6 sm:px-10 lg:px-[94px] pt-12 pb-14">
+                <div className="relative max-w-6xl mx-auto px-4 sm:px-8 lg:px-12 pt-12 pb-14">
 
                     <motion.div
                         initial={{ opacity: 0, y: 24 }}
@@ -49,12 +49,11 @@ function Activity() {
                             </span>
                         </div>
 
-                        <h1
-                            className="mt-3 font-editorial text-[#070D20] font-bold tracking-tight leading-[1.05]"
-                            style={{ fontSize: 'clamp(2.4rem, 6vw, 4.5rem)' }}
+                        <h2
+                            className="mt-3 font-sans text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#070D20] tracking-tight"
                         >
-                            Activities <span className="italic font-normal">&amp; Gallery</span>
-                        </h1>
+                            Activities &amp; Gallery
+                        </h2>
                         <p className="mt-3 max-w-xl text-[#60687E] font-light text-base leading-relaxed">
                             A collection of moments from university activities, student organizations, and competitions I've been part of.
                         </p>
@@ -67,11 +66,11 @@ function Activity() {
             </header>
 
             {/* ── Collage ── */}
-            <main className="max-w-6xl mx-auto px-6 sm:px-10 lg:px-[94px] py-14 pb-28">
+            <main className="max-w-6xl mx-auto px-4 sm:px-8 lg:px-12 py-10 pb-20">
                 {visible.length === 0 ? (
-                    <p className="pl-mono text-center py-20 text-[#60687E]">Belum ada foto kegiatan.</p>
+                    <p className="pl-mono text-center py-16 text-[#60687E]">Belum ada foto kegiatan.</p>
                 ) : (
-                    <div key={filter} className="columns-1 sm:columns-2 lg:columns-3 gap-6">
+                    <div key={filter} className="columns-2 sm:columns-3 lg:columns-4 gap-4">
                         {visible.map((item, i) => {
                             const tilt = TILT[i % TILT.length];
                             return (
@@ -79,24 +78,23 @@ function Activity() {
                                     key={item.id}
                                     type="button"
                                     onClick={() => setActive(i)}
-                                    initial={{ opacity: 0, y: 24, rotate: 0 }}
-                                    whileInView={{ opacity: 1, y: 0, rotate: tilt * 0.7 }}
+                                    initial={{ opacity: 0, y: 16, rotate: 0 }}
+                                    whileInView={{ opacity: 1, y: 0, rotate: tilt * 0.5 }}
                                     whileHover={{ rotate: 0, scale: 1.02, zIndex: 10 }}
-                                    viewport={{ once: true, margin: '-40px' }}
-                                    transition={{ duration: 0.45, delay: (i % 3) * 0.06 }}
-                                    className="relative block w-full mb-6 break-inside-avoid rounded-2xl p-3 text-left cursor-zoom-in bg-white border border-[#E8E2D5] shadow-sm hover:shadow-lg transition-all"
+                                    viewport={{ once: true, margin: '-30px' }}
+                                    transition={{ duration: 0.35, delay: (i % 4) * 0.04 }}
+                                    className="relative block w-full mb-4 break-inside-avoid rounded-xl p-2 text-left cursor-zoom-in bg-white border border-[#E8E2D5] shadow-xs hover:shadow-md transition-all"
                                 >
-                                    <div className="relative overflow-hidden rounded-xl bg-[#F5F1E8]">
+                                    <div className="relative overflow-hidden rounded-lg bg-[#F5F1E8]">
                                         <img src={item.image} loading="lazy" className="w-full h-auto block" />
                                         {item.category && (
-                                            <span className="absolute top-2.5 left-2.5 font-mono-tag text-[9px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-[#070D20] text-[#FFE34F]">
+                                            <span className="absolute top-2 left-2 font-mono-tag text-[8px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded bg-[#070D20] text-[#FFE34F]">
                                                 {item.category}
                                             </span>
                                         )}
                                     </div>
-                                    <div className="px-1 pt-3 pb-1">
-                                        {/* <p className="font-editorial font-bold text-sm sm:text-base text-[#070D20] leading-snug">{item.title}</p> */}
-                                        <p className="pl-mono text-[11px] mt-1 text-[#60687E]">
+                                    <div className="px-0.5 pt-2 pb-0.5">
+                                        <p className="pl-mono text-[10px] text-[#60687E] truncate">
                                             {[item.date, item.caption].filter(Boolean).join(' · ')}
                                         </p>
                                     </div>

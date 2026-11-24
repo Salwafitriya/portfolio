@@ -117,22 +117,22 @@ export default function ProjectCard({ project, isFeatured = false }) {
                         )}
                     </div>
 
-                    <h3 className="font-editorial text-lg sm:text-xl font-bold leading-snug text-[#070D20] group-hover:text-[#070D20] transition-colors">
+                    <h3 className="font-sans text-lg sm:text-xl font-bold leading-snug text-[#070D20] group-hover:text-[#070D20] transition-colors">
                         {title}
                     </h3>
 
                     {description && (
-                        <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[#60687E] line-clamp-2 font-light">
+                        <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[#60687E] font-light">
                             {description}
                         </p>
                     )}
                 </div>
 
-                <div className="mt-5 pt-3 border-t border-[#E8E2D5]/70 flex items-center justify-between">
-                    <span className="text-[11px] font-mono-tag text-[#60687E] truncate max-w-[180px]">
+                <div className="mt-5 pt-3 border-t border-[#E8E2D5]/70 flex items-center justify-between gap-2">
+                    <span className="text-[11px] font-mono-tag text-[#60687E] leading-tight">
                         {tech.slice(0, 3).join(' · ')}
                     </span>
-                    <span className="w-8 h-8 rounded-full border border-[#E8E2D5] flex items-center justify-center text-[#070D20] transition-all duration-300 group-hover:bg-[#070D20] group-hover:border-[#070D20] group-hover:text-[#FFE34F] group-hover:-rotate-45">
+                    <span className="w-8 h-8 shrink-0 rounded-full border border-[#E8E2D5] flex items-center justify-center text-[#070D20] transition-all duration-300 group-hover:bg-[#070D20] group-hover:border-[#070D20] group-hover:text-[#FFE34F] group-hover:-rotate-45">
                         <FaArrowRight size={10} />
                     </span>
                 </div>
