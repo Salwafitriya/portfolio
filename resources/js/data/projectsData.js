@@ -209,9 +209,9 @@ const projects = [
         mockup: '/assets/mockup/desaged.png',
         background: '#F5F0FF',
         accent: '#8B44F7',
-        links: {
-            youtube: 'https://youtu.be/plbw_RV6gUw',
-        },
+        // links: {
+        //     youtube: 'https://youtu.be/plbw_RV6gUw',
+        // },
         tech: ['Figma', 'Notion'],
         year: '2024',
         role: 'UI/UX Designer & System Analyst',
@@ -235,9 +235,9 @@ const projects = [
         mockup: '/assets/project/nuraga/DETAIL LAPORAN.png',
         background: '#F5F0FF',
         accent: '#8B44F7',
-        links: {
-            youtube: 'https://youtu.be/plbw_RV6gUw',
-        },
+        // links: {
+        //     youtube: 'https://youtu.be/plbw_RV6gUw',
+        // },
         tech: ['Figma'],
         year: '2023',
         role: 'System Analyst & Project Manager',

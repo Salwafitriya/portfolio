@@ -102,7 +102,7 @@ export default function HeaderNavbar() {
               className="inline-flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-full border border-[#E8E2D5] dark:border-white/20 bg-white dark:bg-[#141B2D] text-xs sm:text-sm font-semibold text-[#141B2D] dark:text-white hover:bg-[#FAF7F0] dark:hover:bg-[#1E2638] shadow-xs transition-colors"
             >
               <FaDownload size={12} className="opacity-75" />
-              <span>Unduh CV</span>
+              <span>Download CV</span>
               <FaChevronDown size={10} className={`opacity-60 transition-transform duration-200 ${cvDropdownOpen ? 'rotate-180' : ''}`} />
             </button>
 
@@ -112,7 +112,7 @@ export default function HeaderNavbar() {
                 onMouseLeave={() => setCvDropdownOpen(false)}
               >
                 <a
-                  href="/assets/foto/certificate/SCA511-2306-2508015938-Salwa Fitriyatunnisa.pdf"
+                  href="/assets/cv/IT_Data Analyst_SALWA FITRIYATUNNISA_CV.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block px-4 py-2.5 text-xs text-[#141B2D] dark:text-white hover:bg-[#F5F1E8] dark:hover:bg-white/10 transition-colors font-medium"

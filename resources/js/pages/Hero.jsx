@@ -139,9 +139,9 @@ export default function Hero() {
           transition={{ duration: 0.6 }}
           className="max-w-3xl"
         >
-          <div className="inline-flex items-center gap-2">
+          {/* <div className="inline-flex items-center gap-2">
             Welcome to
-          </div>
+          </div> */}
 
           <h1
             className="mt-2 font-semibold tracking-tight leading-[1.05]

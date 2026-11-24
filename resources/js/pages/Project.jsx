@@ -39,7 +39,7 @@ function Projects() {
                     <h2
                         className="font-sans text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#070D20] dark:text-white tracking-tight"
                     >
-                        Selected Projects
+                        Projects Portfolio
                     </h2>
 
                     {/* Filter Bar with Editorial styling */}
