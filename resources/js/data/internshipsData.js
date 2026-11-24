@@ -31,10 +31,10 @@ const internships = [
         ],
         technologies: ['SAP S/4HANA', 'SAP MM', 'Microsoft Excel'],
         softSkills: ['Analytical Thinking', 'Client Communication', 'Cross-team Collaboration', 'Attention to Detail'],
-        stats: [
-            { value: '20+', label: 'Issues solved' },
-            { value: '10,000+', label: 'Records processed' },
-        ],
+        // stats: [
+        //     { value: '20+', label: 'Issues solved' },
+        //     { value: '10,000+', label: 'Records processed' },
+        // ],
         // referral: null,
         photos: [
             {
@@ -84,10 +84,10 @@ const internships = [
         ],
         technologies: ['CodeIgniter 4', 'PHP', 'MySQL', 'Bootstrap', 'JavaScript', 'Figma', 'Git', 'DBeaver'],
         softSkills: ['Problem Solving', 'Proactive Communication', 'Project Management', 'Teamwork'],
-        stats: [
-            { value: '2', label: 'Modules built' },
-            { value: '40+', label: 'Employees served' },
-        ],
+        // stats: [
+        //     { value: '2', label: 'Modules built' },
+        //     { value: '40+', label: 'Employees served' },
+        // ],
         // referral: {
         //     name: 'Eky Anggara',
         //     title: 'Mentor and UI/UX Designer',

@@ -202,9 +202,9 @@ function ProjectDetail() {
                             ))}
                         </div>
 
-                        {/* Gambar ke-3 dst: 2 kolom, ukuran lebih kecil (cocok untuk mockup HP) */}
+                        {/* Gambar ke-3 dst: grid responsif menjaga aspek rasio asli gambar */}
                         {documentation.length > 2 && (
-                            <div className="grid grid-cols-2 sm:grid-cols-2 gap-4 mt-8">
+                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-8">
                                 {documentation.slice(2).map((src, i) => (
                                     <motion.button
                                         key={src}
@@ -222,7 +222,7 @@ function ProjectDetail() {
                                             src={src}
                                             alt={`${title} documentation ${i + 3}`}
                                             loading="lazy"
-                                            className="w-full aspect-[422/900] object-contain block transition-transform duration-500 group-hover:scale-[1.03]"
+                                            className="w-full h-auto object-contain block transition-transform duration-500 group-hover:scale-[1.03]"
                                         />
                                     </motion.button>
                                 ))}

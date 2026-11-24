@@ -19,12 +19,10 @@ function PortfolioPage() {
   useEffect(() => {
     if (location.hash) {
       const id = decodeURIComponent(location.hash.replace('#', ''));
-      // Timeout panjang agar snap layout selesai render
-      setTimeout(() => {
+      const scrollToTarget = () => {
         const container = containerRef.current;
         const element = document.getElementById(id);
         if (element && container) {
-          // Hitung offset element relatif terhadap container
           const containerRect = container.getBoundingClientRect();
           const elementRect = element.getBoundingClientRect();
           const offset = elementRect.top - containerRect.top + container.scrollTop;
@@ -32,7 +30,16 @@ function PortfolioPage() {
         } else if (element) {
           element.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
-      }, 300);
+      };
+
+      // Coba langsung dan coba lagi setelah render selesai
+      scrollToTarget();
+      const t1 = setTimeout(scrollToTarget, 100);
+      const t2 = setTimeout(scrollToTarget, 350);
+      return () => {
+        clearTimeout(t1);
+        clearTimeout(t2);
+      };
     }
   }, [location]);
 

@@ -39,9 +39,18 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="relative overflow-hidden bg-[#070D20] text-white"
+      className="relative min-h-screen w-full overflow-hidden bg-[#070D20] text-white flex flex-col justify-between"
       style={{ fontFamily: "'Poppins', sans-serif" }}
     >
+      {/* Background foto dan overlay */}
+      <img
+        src="/assets/foto/bg-porto-2.jpg"
+        alt=""
+        className="absolute inset-0 w-full h-full object-cover object-center"
+      />
+      <div className="absolute inset-0 bg-[#070D20]/60" />
+      <div className="absolute inset-0 bg-gradient-to-t from-[#070D20]/95 via-[#070D20]/40 to-[#070D20]/75" />
+
       {/* Cahaya aksen lembut senada dengan Hero */}
       <div
         className="absolute inset-0 pointer-events-none"

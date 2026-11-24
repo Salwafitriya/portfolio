@@ -97,7 +97,7 @@ function Internship() {
 
     return (
         <div
-            id="internship"
+            id="experience"
             className="min-h-screen bg-[#F5F1E8] text-[#141B2D] overflow-x-hidden"
             style={{ fontFamily: "'Poppins', sans-serif" }}
         >

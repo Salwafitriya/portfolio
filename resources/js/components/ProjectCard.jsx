@@ -70,8 +70,7 @@ export default function ProjectCard({ project, isFeatured = false }) {
                     {/* Right: Big Mockup */}
                     <div className="lg:col-span-7 order-1 lg:order-2">
                         <div
-                            className="aspect-[16/10] sm:aspect-[16/9] rounded-2xl overflow-hidden flex items-center justify-center p-6 sm:p-10 border border-[#E8E2D5]/60 transition-transform duration-500 group-hover:scale-[1.01]"
-                            style={{ backgroundColor: background || '#F5F1E8' }}
+                            className="aspect-[16/10] sm:aspect-[16/9] rounded-2xl overflow-hidden flex items-center justify-center p-6 sm:p-10 transition-transform duration-500 group-hover:scale-[1.01]"
                         >
                             <img
                                 src={mockup || image}
@@ -93,14 +92,13 @@ export default function ProjectCard({ project, isFeatured = false }) {
             className="group flex flex-col h-full rounded-2xl bg-white border border-[#E8E2D5] p-5 shadow-sm hover:shadow-lg transition-all duration-300 focus-visible:outline-none"
         >
             <div
-                className="aspect-[16/10] rounded-xl overflow-hidden flex items-center justify-center border border-[#E8E2D5]/50 transition-colors duration-300"
-                style={{ backgroundColor: background || '#F5F1E8' }}
+                className="aspect-[16/10] rounded-xl overflow-hidden flex items-center justify-center transition-colors duration-300"
             >
                 <img
                     src={mockup || image}
                     alt={title}
                     loading="lazy"
-                    className="w-full h-full object-contain p-4 drop-shadow-md transition-transform duration-500 group-hover:scale-[1.05]"
+                    className="w-full h-full object-contain p-2 drop-shadow-md transition-transform duration-500 group-hover:scale-[1.05]"
                 />
             </div>
 

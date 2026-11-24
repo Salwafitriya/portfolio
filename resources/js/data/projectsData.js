@@ -70,6 +70,35 @@ const projects = [
     },
     {
         id: 3,
+        slug: 'Simpeg',
+        title: 'Sistem Kepegawaian PT Nusantara Global Inovasi',
+        category: 'Web Development',
+        description:
+            'Personnel management (HR) web application for procurement,employee feedback & complaints, and HSS Fieldwork Schedule ',
+        image: '/assets/project/simpeg/ngi 1.png',
+        mockup: '/assets/project/simpeg/ngi 1.png',
+        background: '#d8c6a0',
+        accent: '#4F67E8',
+        links: {
+            github: 'https://github.com/nginovasidev/sobat_hss',
+        },
+        tech: ['CodeIgniter 4', 'JavaScript', 'PHP', 'MySQL', 'DBeaver', 'Git'],
+        year: '2025',
+        role: 'Full Stack Developer & System Analyst',
+        longDescription:
+            'Sistem Informasi Kepegawaian (SIMPEG) is a web-based HR management system for PT Nusantara Global Inovasi. It manages employee data, procurement requests, performance feedback, and fieldwork schedules.',
+        documentation: [
+            '/assets/project/simpeg/detail riwayat_persetujuan revisi untuk karyawan.png',
+            '/assets/project/simpeg/aduan_detail dari karyawan.png',
+            '/assets/project/simpeg/update form dari karyawan_lampiran.png',
+            '/assets/project/simpeg/detail riwayat item dan lampiran_persetujuan revisi untuk karyawan.png',
+            '/assets/project/simpeg/staff finance up bukti form.png',
+            '/assets/project/simpeg/NGI (5).png',
+
+        ],
+    },
+    {
+        id: 4,
         slug: 'sirata',
         title: 'Sistem Informasi Surat Menyurat Mahasiswa (SIRATA)',
         category: 'Web Development',
@@ -96,7 +125,7 @@ const projects = [
         ],
     },
     {
-        id: 4,
+        id: 5,
         slug: 'posyandu-web',
         title: 'Website Pencatatan Posyandu',
         category: 'Web Development',
@@ -120,12 +149,12 @@ const projects = [
         ],
     },
     {
-        id: 5,
+        id: 6,
         slug: 'mingle',
         title: 'Mingle — Project Management App',
         category: 'UI/UX Design',
         description:
-            'A clean, modern UI/UX design for a collaborative project-management mobile application, focused on intuitive task tracking and team communication.',
+            'UI/UX design for a collaborative project-management mobile application, focused on intuitive task tracking and team communication.',
         image: '/assets/Fitst Page.png',
         mockup: '/assets/mockup/migle.png',
         background: '#F0FFF6',
@@ -145,7 +174,7 @@ const projects = [
     },
 
     {
-        id: 6,
+        id: 7,
         slug: 'kiabook',
         title: 'KIABook Application',
         category: 'Mobile App',
@@ -170,7 +199,7 @@ const projects = [
         },
     },
     {
-        id: 7,
+        id: 8,
         slug: 'desaged',
         title: 'DESAGED Mobile App',
         category: 'UI/UX Design',
@@ -196,7 +225,7 @@ const projects = [
         ],
     },
     {
-        id: 8,
+        id: 9,
         slug: 'nuraga',
         title: 'Nuraga Mobile App',
         category: 'UI/UX Design',

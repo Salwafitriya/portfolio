@@ -152,7 +152,7 @@ const About = () => {
 
           {/* Baris 3: Internship dump & NGI */}
           <div className="flex gap-4 items-end mt-2">
-            <FolderFile href="#internship" line1="Experiences" line2="dump" />
+            <FolderFile href="#experience" line1="Experiences" line2="dump" />
             <PhotoFile
               href="#internship"
               src="/assets/foto/NGI.jpeg"

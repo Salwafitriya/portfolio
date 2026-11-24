@@ -33,6 +33,15 @@ const certifications = [
     },
     {
         id: 4,
+        title: 'Learning Basic ABAP Programming',
+        issuer: 'SAP Learning',
+        date: 'Nov 2026',
+        category: 'ERP',
+        image: 'assets/foto/certificate/img/certificate learning basic ABAP Programming-1.png',
+        credentialUrl: 'assets/foto/certificate/certificate learning basic ABAP Programming.pdf',
+    },
+    {
+        id: 5,
         title: 'Junior Security Operation Center Analyst',
         issuer: 'Digital Talent Scholarship (Kominfo)',
         date: 'May 2024',
@@ -41,7 +50,7 @@ const certifications = [
         credentialUrl: '/assets/foto/certificate/Sertifikat Digitalent (1).pdf',
     },
     {
-        id: 5,
+        id: 6,
         title: 'Belajar Membuat Aplikasi Back-End untuk Pemula dengan Google Cloud',
         issuer: 'Dicoding Indonesia',
         date: 'May 2025',
@@ -50,7 +59,7 @@ const certifications = [
         credentialUrl: 'https://www.dicoding.com/certificates/2VX3KD463XYQ',
     },
     {
-        id: 6,
+        id: 7,
         title: 'TOEIC Official Institutional Score Report (Score: 750)',
         issuer: 'ETS (Educational Testing Service)',
         date: 'Nov 2025',
@@ -59,13 +68,31 @@ const certifications = [
         credentialUrl: '/assets/foto/certificate/TOEIC 2026 salwa fittiyatunnisa.pdf',
     },
     {
-        id: 7,
+        id: 8,
         title: 'Indonesian International Student Mobility Awards (IISMA)',
         issuer: 'Kemendikbudristek & P.Porto (Portugal)',
         date: 'Dec 2024',
         category: 'International Mobility',
         image: '/assets/IISMA_certificate.jpg',
         credentialUrl: '',
+    },
+    {
+        id: 9,
+        title: 'Inventory Management in SAP Cloud ERP - Course Completion',
+        issuer: 'SAP Learning',
+        date: 'Nov 2026',
+        category: 'ERP',
+        image: 'assets/foto/certificate/img/certificate inventory management course-1.png',
+        credentialUrl: 'assets/foto/certificate/certificate inventory management course.pdf',
+    },
+    {
+        id: 10,
+        title: 'Exploring Foundations of Physical Inventory in SAP S/4HANA Cloud Private Edition',
+        issuer: 'SAP Learning',
+        date: 'Nov 2026',
+        category: 'ERP',
+        image: 'assets/foto/certificate/img/certificate phisycal inventory-1.png',
+        credentialUrl: 'assets/foto/certificate/certificate phisycal inventory.pdf',
     },
 ];
 

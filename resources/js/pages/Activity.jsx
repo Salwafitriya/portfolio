@@ -42,7 +42,7 @@ function Activity() {
                     >
                         <div className="inline-flex items-center gap-2">
                             <span className="font-mono-tag text-xs uppercase tracking-widest font-bold text-[#070D20]/75 bg-[#FFE34F] px-2.5 py-0.5 rounded">
-                                Photo Dump ✦
+                                Photo Dump
                             </span>
                             <span className="text-xs font-mono-tag text-[#60687E]">
                                 Campus &amp; Events
@@ -87,7 +87,7 @@ function Activity() {
                                     className="relative block w-full mb-6 break-inside-avoid rounded-2xl p-3 text-left cursor-zoom-in bg-white border border-[#E8E2D5] shadow-sm hover:shadow-lg transition-all"
                                 >
                                     <div className="relative overflow-hidden rounded-xl bg-[#F5F1E8]">
-                                        <img src={item.image} alt={item.title} loading="lazy" className="w-full h-auto block" />
+                                        <img src={item.image} loading="lazy" className="w-full h-auto block" />
                                         {item.category && (
                                             <span className="absolute top-2.5 left-2.5 font-mono-tag text-[9px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-[#070D20] text-[#FFE34F]">
                                                 {item.category}
@@ -95,7 +95,7 @@ function Activity() {
                                         )}
                                     </div>
                                     <div className="px-1 pt-3 pb-1">
-                                        <p className="font-editorial font-bold text-sm sm:text-base text-[#070D20] leading-snug">{item.title}</p>
+                                        {/* <p className="font-editorial font-bold text-sm sm:text-base text-[#070D20] leading-snug">{item.title}</p> */}
                                         <p className="pl-mono text-[11px] mt-1 text-[#60687E]">
                                             {[item.date, item.caption].filter(Boolean).join(' · ')}
                                         </p>

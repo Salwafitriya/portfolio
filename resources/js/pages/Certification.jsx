@@ -67,65 +67,62 @@ function Certification() {
                     <p className="pl-mono text-center py-20 text-[#60687E]">Belum ada sertifikat.</p>
                 ) : (
                     <div key={filter} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                        {visible.map((c, i) => {
-                            const tilt = TILT[i % TILT.length];
-                            return (
-                                <motion.article
-                                    key={c.id}
-                                    initial={{ opacity: 0, y: 24, rotate: 0 }}
-                                    whileInView={{ opacity: 1, y: 0, rotate: tilt * 0.6 }}
-                                    whileHover={{ rotate: 0, y: -4, zIndex: 10 }}
-                                    viewport={{ once: true, margin: '-40px' }}
-                                    transition={{ duration: 0.45, delay: (i % 3) * 0.06 }}
-                                    className="relative rounded-2xl p-4 flex flex-col bg-white border border-[#E8E2D5] shadow-sm hover:shadow-lg transition-all"
-                                >
-                                    <Tape className="-top-2 left-1/2 -translate-x-1/2 -rotate-2" />
+                        {visible.map((c, i) => (
+                            <motion.article
+                                key={c.id}
+                                initial={{ opacity: 0, y: 24 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                whileHover={{ y: -4, zIndex: 10 }}
+                                viewport={{ once: true, margin: '-40px' }}
+                                transition={{ duration: 0.45, delay: (i % 3) * 0.06 }}
+                                className="relative rounded-2xl p-4 flex flex-col bg-white border border-[#E8E2D5] shadow-sm hover:shadow-lg transition-shadow"
+                            >
+                                <Tape className="-top-2 left-1/2 -translate-x-1/2" />
 
-                                    <div className="rounded-xl p-2.5 flex flex-col gap-3 flex-1 bg-[#F5F1E8]/50 border border-[#E8E2D5]/70">
-                                        <button
-                                            type="button"
-                                            onClick={() => setActive(i)}
-                                            className="relative block aspect-[4/3] overflow-hidden rounded-lg bg-white p-1.5 shadow-sm cursor-zoom-in"
-                                            aria-label={`Perbesar ${c.title}`}
-                                        >
-                                            <img
-                                                src={c.image}
-                                                alt={c.title}
-                                                loading="lazy"
-                                                className="w-full h-full object-cover rounded"
-                                            />
-                                            {c.category && (
-                                                <span className="absolute top-3 left-3 font-mono-tag text-[9px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-[#070D20] text-[#FFE34F]">
-                                                    {c.category}
-                                                </span>
-                                            )}
-                                        </button>
+                                <div className="rounded-xl p-2.5 flex flex-col gap-3 flex-1 bg-[#F5F1E8]/50 border border-[#E8E2D5]/70">
+                                    <button
+                                        type="button"
+                                        onClick={() => setActive(i)}
+                                        className="relative block aspect-[4/3] overflow-hidden rounded-lg bg-white p-1.5 shadow-sm cursor-zoom-in"
+                                        aria-label={`Perbesar ${c.title}`}
+                                    >
+                                        <img
+                                            src={c.image}
+                                            alt={c.title}
+                                            loading="lazy"
+                                            className="w-full h-full object-cover rounded"
+                                        />
+                                        {c.category && (
+                                            <span className="absolute top-3 left-3 font-mono-tag text-[9px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-[#070D20] text-[#FFE34F]">
+                                                {c.category}
+                                            </span>
+                                        )}
+                                    </button>
 
-                                        <div className="px-1 flex flex-col justify-between flex-1">
-                                            <div>
-                                                <h3 className="font-editorial font-bold text-base sm:text-lg text-[#070D20] leading-snug">{c.title}</h3>
-                                                <p className="pl-mono text-[11px] mt-1 text-[#60687E]">
-                                                    {[c.issuer, c.date].filter(Boolean).join(' · ')}
-                                                </p>
-                                            </div>
-
-                                            {c.credentialUrl && (
-                                                <div className="mt-4 pt-3 border-t border-[#E8E2D5]">
-                                                    <a
-                                                        href={c.credentialUrl}
-                                                        target="_blank"
-                                                        rel="noopener noreferrer"
-                                                        className="pl-mono inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-[#070D20] hover:text-[#070D20]/60 transition-colors"
-                                                    >
-                                                        Lihat kredensial <FaExternalLinkAlt size={10} />
-                                                    </a>
-                                                </div>
-                                            )}
+                                    <div className="px-1 flex flex-col justify-between flex-1">
+                                        <div>
+                                            <h3 className="font-editorial font-bold text-base sm:text-lg text-[#070D20] leading-snug">{c.title}</h3>
+                                            <p className="pl-mono text-[11px] mt-1 text-[#60687E]">
+                                                {[c.issuer, c.date].filter(Boolean).join(' · ')}
+                                            </p>
                                         </div>
+
+                                        {c.credentialUrl && (
+                                            <div className="mt-4 pt-3 border-t border-[#E8E2D5]">
+                                                <a
+                                                    href={c.credentialUrl}
+                                                    target="_blank"
+                                                    rel="noopener noreferrer"
+                                                    className="pl-mono inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-[#070D20] hover:text-[#070D20]/60 transition-colors"
+                                                >
+                                                    Details <FaExternalLinkAlt size={10} />
+                                                </a>
+                                            </div>
+                                        )}
                                     </div>
-                                </motion.article>
-                            );
-                        })}
+                                </div>
+                            </motion.article>
+                        ))}
                     </div>
                 )}
             </main>

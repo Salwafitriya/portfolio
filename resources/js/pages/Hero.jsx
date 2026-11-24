@@ -14,7 +14,7 @@ const CONFIG = {
     { label: 'Home', href: '#home' },
     { label: 'About', href: '#about' },
     { label: 'Projects', href: '#projects' },
-    { label: 'Internships', href: '#internships' },
+    { label: 'Experiences', href: '#experience' },
     { label: 'Activities', href: '#activities' },
     { label: 'Certifications', href: '#certifications' },
     { label: 'Contact', href: '#contact' },

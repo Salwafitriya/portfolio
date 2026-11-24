@@ -9,10 +9,6 @@ function Projects() {
     const navigate = useNavigate();
     const [filter, setFilter] = useState('All');
 
-    useEffect(() => {
-        window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
-    }, []);
-
     const categories = useMemo(
         () => ['All', ...Array.from(new Set(projects.map((p) => p.category).filter(Boolean)))],
         []
