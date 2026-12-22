@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import { FaArrowLeft } from 'react-icons/fa';
 import projects from '../data/projectsData';
 import ProjectCard from '../components/ProjectCard';
+import SkillExplorer from '../components/SkillExplorer';
 
 function Projects() {
     const navigate = useNavigate();
@@ -63,6 +64,9 @@ function Projects() {
                         </div>
                     )}
                 </motion.header>
+
+                {/* Interactive Skill Explorer */}
+                <SkillExplorer />
 
                 {/* Projects Grid Content */}
                 {visible.length === 0 ? (

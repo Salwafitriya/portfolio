@@ -5,16 +5,19 @@
 const internships = [
     {
         id: 1,
+        slug: 'accenture-indonesia-sap-mm',
         company: 'Accenture Indonesia',
         shortName: 'Accenture (ACN)',
+        logo: '/assets/logo-perusahaan/Accenture_logo.svg',
         role: 'SAP Materials Management Intern',
         location: 'Semarang, Indonesia',
         period: '19 Nov 2025 – 13 Mar 2026',
-        clientProject: 'Project: Telkomsel',
+        clientProject: 'Enterprise Telecommunications Client',
         type: 'Enterprise Consulting',
+        engagementType: 'Internship',
         badge: 'SAP S/4HANA MM',
         description:
-            'Supported SAP MM Non-Finance activities related to procurement, asset, and material management processes on the Telkomsel project, including process mapping, workflow analysis, and functional consulting support.',
+            'Supported SAP MM Non-Finance activities related to procurement, asset, and material management processes on an enterprise telecommunications engagement, including process mapping, workflow analysis, and functional consulting support.',
         highlights: [
             'Supported SAP MM Non-Finance activities related to procurement, asset, and material management processes, including process mapping and workflow analysis',
             'Extracted, processed, and validated 10,000+ procurement records in SAP MM',
@@ -31,11 +34,6 @@ const internships = [
         ],
         technologies: ['SAP S/4HANA', 'SAP MM', 'Microsoft Excel'],
         softSkills: ['Analytical Thinking', 'Client Communication', 'Cross-team Collaboration', 'Attention to Detail'],
-        // stats: [
-        //     { value: '20+', label: 'Issues solved' },
-        //     { value: '10,000+', label: 'Records processed' },
-        // ],
-        // referral: null,
         photos: [
             {
                 url: '/assets/foto/internship/acn/acn 1.jpeg',
@@ -59,8 +57,11 @@ const internships = [
     },
     {
         id: 2,
+        slug: 'ngi-full-stack-web-developer',
         company: 'PT Nusantara Global Inovasi (NGI)',
         shortName: 'PT NGI',
+        logo: '/assets/logo-perusahaan/Logo NGI.webp',
+        engagementType: 'Internship',
         role: 'Full Stack Web Developer Intern',
         location: 'Semarang, Indonesia',
         period: '4 Aug 2025 – 14 Nov 2025',
@@ -84,15 +85,6 @@ const internships = [
         ],
         technologies: ['CodeIgniter 4', 'PHP', 'MySQL', 'Bootstrap', 'JavaScript', 'Figma', 'Git', 'DBeaver'],
         softSkills: ['Problem Solving', 'Proactive Communication', 'Project Management', 'Teamwork'],
-        // stats: [
-        //     { value: '2', label: 'Modules built' },
-        //     { value: '40+', label: 'Employees served' },
-        // ],
-        // referral: {
-        //     name: 'Eky Anggara',
-        //     title: 'Mentor and UI/UX Designer',
-        //     mail: 'ekyanggara@gmail.com/',
-        // },
         photos: [
             {
                 url: '/assets/foto/internship/ngi/ngi 1.png',
@@ -116,8 +108,11 @@ const internships = [
     },
     {
         id: 3,
+        slug: 'phapros-audit-data-analytics',
         company: 'PT Phapros Tbk',
         shortName: 'PT Phapros Tbk',
+        logo: '/assets/logo-perusahaan/Logo PT Phapros Tbk.png',
+        engagementType: 'Professional',
         role: 'Audit, Monitoring, and Data Analytics',
         location: 'Semarang, Indonesia',
         period: 'Sept 2026 - Present',
@@ -140,15 +135,6 @@ const internships = [
         ],
         technologies: ['Power BI', 'Microsoft Excel', 'QAD'],
         softSkills: ['Analytical Thinking', 'Data-Driven Decision Making', 'Integrity & Confidentiality', 'Detail-Oriented'],
-        stats: [
-            // { value: '2', label: 'Dashboards built' },
-            // { value: '6+', label: 'Departments analyzed' },
-        ],
-        // referral: {
-        //     name: 'Salwa Nadhifa Rahma',
-        //     title: 'Jabatan mentor atau supervisor',
-        //     linkedin: 'https://www.linkedin.com/in/salwa-nadhifa-rahma/',
-        // },
         photos: [
             {
                 url: '/assets/foto/internship/Phapros/phapros 1.jpeg',

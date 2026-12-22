@@ -1,70 +1,108 @@
-import React, { useEffect } from 'react';
+import React, { Suspense, lazy, useEffect, useState } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
+import { AnimatePresence, motion } from 'framer-motion';
 import HeaderNavbar from '../components/HeaderNavbar';
-import HeroSection from './Hero';
-import About from './About';
-import Project from './Project';
-// import Certificate from './Certificate';
-import Contact from './Contact';
-import ProjectDetail from './ProjectDetail';
-import Activity from './Activity';
-import Internship from './Internship';
-import Certification from './Certification';
+import CommandPalette from '../components/CommandPalette';
+import OceanBackdrop from '../components/ocean/OceanBackdrop';
+import DepthIndicator from '../components/ocean/DepthIndicator';
+import DocumentMeta from '../components/seo/DocumentMeta';
+import { useMode } from '../context/ModeContext';
+import Surface from './sections/Surface';
+import SunlightZone from './sections/SunlightZone';
+import TwilightZone from './sections/TwilightZone';
+import MidnightZone from './sections/MidnightZone';
+import DeepZone from './sections/DeepZone';
+import Abyss from './sections/Abyss';
 
+const ProjectDetail = lazy(() => import('./ProjectDetail'));
+const ExperienceDetail = lazy(() => import('./ExperienceDetail'));
+const CertificationDetail = lazy(() => import('./CertificationDetail'));
+const ActivityDetail = lazy(() => import('./ActivityDetail'));
+const Achievements = lazy(() => import('./Achievements'));
+const Certifications = lazy(() => import('./Certifications'));
+const Library = lazy(() => import('./Library'));
 
-/* ─── Main portfolio page (all sections) ─── */
+const RouteFallback = () => (
+  <div className="flex min-h-screen items-center justify-center font-mono-tag text-xs" style={{ color: 'var(--accent)' }}>
+    Descending…
+  </div>
+);
+
 function PortfolioPage() {
-  const location = useLocation();
-
-  useEffect(() => {
-    if (location.hash) {
-      const id = decodeURIComponent(location.hash.replace('#', ''));
-      const scrollToTarget = () => {
-        const element = document.getElementById(id);
-        if (element) {
-          element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-      };
-
-      scrollToTarget();
-      const t1 = setTimeout(scrollToTarget, 100);
-      const t2 = setTimeout(scrollToTarget, 350);
-      return () => {
-        clearTimeout(t1);
-        clearTimeout(t2);
-      };
-    }
-  }, [location]);
-
   return (
-    <div
-      className="bg-[#F5F1E8] dark:bg-[#070D20] font-sans antialiased text-[#141B2D] dark:text-[#E2E8F0] selection:bg-[#FFE34F] selection:text-[#070D20] transition-colors duration-300 min-h-screen"
-    >
+    <div className="app-shell">
       <HeaderNavbar />
-      <HeroSection />
-      <About />
-      <Project />
-      <Internship />
-      <Certification />
-      <Activity />
-      <Contact />
+      <Surface />
+      <SunlightZone />
+      <TwilightZone />
+      <MidnightZone />
+      <DeepZone />
+      <Abyss />
     </div>
   );
 }
 
-/* ─── Router root ─── */
-function App() {
+export default function App() {
+  const location = useLocation();
+  const [cmdOpen, setCmdOpen] = useState(false);
+  const { isSurface } = useMode();
+
+  useEffect(() => {
+    const onKeyDown = (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setCmdOpen((prev) => !prev);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, []);
+
+  useEffect(() => {
+    if (!location.hash) return;
+    const id = decodeURIComponent(location.hash.replace('#', ''));
+    const scroll = () => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    const t1 = window.setTimeout(scroll, 60);
+    const t2 = window.setTimeout(scroll, 320);
+    return () => { window.clearTimeout(t1); window.clearTimeout(t2); };
+  }, [location]);
+
   return (
-    <Routes>
-      <Route path="/" element={<PortfolioPage />} />
-      <Route path="/internship" element={<Internship />} />
-      <Route path="/activities" element={<Activity />} />
-      <Route path="/certifications" element={<Certification />} />
-      <Route path="/projects/:slug" element={<ProjectDetail />} />
-      {/* Catch-all — redirect unknown paths back to home */}
-      <Route path="*" element={<PortfolioPage />} />
-    </Routes>
+    <>
+      <a className="skip-link" href="#main-content">Skip to content</a>
+      <OceanBackdrop />
+      <DepthIndicator />
+      <DocumentMeta />
+      <CommandPalette isOpen={cmdOpen} onClose={() => setCmdOpen(false)} />
+
+      <div id="main-content">
+        <AnimatePresence mode="wait" initial={false}>
+          <motion.div
+            key={location.pathname}
+            initial={{ opacity: 0, y: isSurface ? 0 : 8 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: isSurface ? 0 : -8 }}
+            transition={{ duration: isSurface ? 0.12 : 0.32, ease: 'easeOut' }}
+          >
+            <Suspense fallback={<RouteFallback />}>
+              <Routes location={location}>
+                <Route path="/" element={<PortfolioPage />} />
+                <Route path="/internship" element={<div className="app-shell"><HeaderNavbar /><TwilightZone /></div>} />
+                <Route path="/experiences/:slug" element={<ExperienceDetail />} />
+                <Route path="/projects/:slug" element={<ProjectDetail />} />
+                <Route path="/certifications" element={<Certifications />} />
+                <Route path="/certifications/:slug" element={<CertificationDetail />} />
+                <Route path="/activities" element={<Achievements />} />
+                <Route path="/activities/:slug" element={<ActivityDetail />} />
+                <Route path="/achievements" element={<Achievements />} />
+                <Route path="/achievements/:slug" element={<ActivityDetail />} />
+                <Route path="/library" element={<Library />} />
+                <Route path="*" element={<PortfolioPage />} />
+              </Routes>
+            </Suspense>
+          </motion.div>
+        </AnimatePresence>
+      </div>
+    </>
   );
 }
-
-export default App;

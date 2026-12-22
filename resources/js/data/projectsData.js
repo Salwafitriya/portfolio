@@ -1,5 +1,3 @@
-import { webview } from "framer-motion/client";
-
 /**
  * Centralized project data.
  * Each entry drives both the Projects section cards and the detail page.
@@ -17,8 +15,8 @@ const projects = [
         category: 'Data Analysis & Web Development',
         description:
             'A machine learning model for sentiment analysis and topic modeling on public discussions related to personal data protection in Indonesia.',
-        image: '/assets/project/sentimen/mockup.png',
-        mockup: '/assets/project/sentimen/mockup.png',
+        image: '/assets/project/sentimen/1.png',
+        mockup: '/assets/project/sentimen/1.png',
         background: '#a5a0d8ff',
         accent: '#5958c7ff',
         links: {
@@ -44,8 +42,8 @@ const projects = [
         category: 'Web Development',
         description:
             'A geographic information system for stunting prevention in Central Java, enabling health workers to visualise and track child-nutrition data on an interactive map.',
-        image: '/assets/bg-card-sigasi.png',
-        mockup: '/assets/mockup/sigasi.png',
+        image: '/assets/project/sigasi/Screenshot 2026-10-09 102955.png',
+        mockup: '/assets/project/sigasi/Screenshot 2026-10-09 102955.png',
         background: '#d8c6a0',
         accent: '#4F67E8',
         links: {
@@ -105,7 +103,7 @@ const projects = [
         description:
             'A document-request management system for D3 Informatics and D4 Computer Engineering students at Politeknik Negeri Semarang — streamlining letter submissions and approvals.',
         image: '/assets/Sirata.png',
-        mockup: '/assets/mockup/sirata.png',
+        mockup: '/assets/Sirata.png',
         background: '#ECEEFF',
         accent: '#7C5CFA',
         links: {
@@ -132,7 +130,7 @@ const projects = [
         description:
             'A web-based dashboard designed to help officers record and manage children’s nutritional data, including weight, height, and MUAC measurements, in a more organized and accessible way.',
         image: '/assets/Web_Nirmala.png',
-        mockup: '/assets/mockup/posyandu web.png',
+        mockup: '/assets/Web_Nirmala.png',
         background: '#FFF8E7',
         accent: '#D4900A',
         links: {
@@ -156,7 +154,7 @@ const projects = [
         description:
             'UI/UX design for a collaborative project-management mobile application, focused on intuitive task tracking and team communication.',
         image: '/assets/Fitst Page.png',
-        mockup: '/assets/mockup/migle.png',
+        mockup: '/assets/Fitst Page.png',
         background: '#F0FFF6',
         accent: '#1EA066',
         links: {
@@ -185,7 +183,7 @@ const projects = [
         background: '#FFF4EC',
         accent: '#F07A2A',
         links: {
-            github: 'https://github.com/Salwafitriya/KIABOOK',
+            github: 'https://github.com/Salwafitriya/KIABOOK.git',
             youtube: 'https://youtu.be/plbw_RV6gUw?si=43a6diz8Srd_15c8',
         },
         tech: ['Flutter', 'Firebase', 'Dart'],
@@ -193,10 +191,6 @@ const projects = [
         role: 'Full-Stack Mobile Developer',
         longDescription:
             'KIABook digitises the traditional KIA booklet used in Posyandu health posts. Parents and midwives can record growth measurements, vaccination history, and pregnancy milestones on any device. Real-time Firebase sync ensures data is always up to date.',
-        links: {
-            github: 'https://github.com/Salwafitriya/KIABOOK.git',
-            youtube: 'https://youtu.be/plbw_RV6gUw?si=43a6diz8Srd_15c8',
-        },
     },
     {
         id: 8,
@@ -217,8 +211,9 @@ const projects = [
         role: 'UI/UX Designer & System Analyst',
         longDescription:
             'DESAGED turns traditional village tourism into a smart experience. Visitors can scan heritage objects for AR overlays with historical facts, use an AI chatbot for local recommendations, and explore a virtual map of the village.',
-        figma: 'https://www.figma.com/proto/kVJyy9P1HjCC2YNsG9IXl2/LOMBA-UPNVJ?node-id=409-736&t=pGkyBBNMrB67q1MZ-1&scaling=min-zoom&content-scaling=fixed&page-id=74%3A224&starting-point-node-id=409%3A736&show-proto-sidebar=1',
-
+        links: {
+            figma: 'https://www.figma.com/proto/kVJyy9P1HjCC2YNsG9IXl2/LOMBA-UPNVJ?node-id=409-736&t=pGkyBBNMrB67q1MZ-1&scaling=min-zoom&content-scaling=fixed&page-id=74%3A224&starting-point-node-id=409%3A736&show-proto-sidebar=1',
+        },
         documentation: [
             '/assets/project/DESAGED/1.png',
             '/assets/project/DESAGED/2.png',
@@ -242,9 +237,10 @@ const projects = [
         year: '2023',
         role: 'System Analyst & Project Manager',
         longDescription:
-            'DESAGED turns traditional village tourism into a smart experience. Visitors can scan heritage objects for AR overlays with historical facts, use an AI chatbot for local recommendations, and explore a virtual map of the village.',
-        figma: 'https://www.figma.com/proto/kVJyy9P1HjCC2YNsG9IXl2/LOMBA-UPNVJ?node-id=409-736&t=pGkyBBNMrB67q1MZ-1&scaling=min-zoom&content-scaling=fixed&page-id=74%3A224&starting-point-node-id=409%3A736&show-proto-sidebar=1',
-
+            'A web and mobile application designed to streamline the reporting of people with mental health conditions in Central Java. Users can submit reports with clear location details, track report progress, and find nearby psychiatric hospitals (RSJ) to help connect individuals with appropriate care.',
+        links: {
+            figma: 'https://www.figma.com/proto/kVJyy9P1HjCC2YNsG9IXl2/LOMBA-UPNVJ?node-id=409-736&t=pGkyBBNMrB67q1MZ-1&scaling=min-zoom&content-scaling=fixed&page-id=74%3A224&starting-point-node-id=409%3A736&show-proto-sidebar=1',
+        },
         documentation: [
             '/assets/project/nuraga/MAIN.jpg',
             '/assets/project/nuraga/DETAIL LAPORAN.jpg',

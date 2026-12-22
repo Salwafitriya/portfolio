@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { FaArrowUpRightFromSquare } from 'react-icons/fa6';
+import OptimizedImage from './ui/OptimizedImage';
 
 /**
  * Modern Minimalist Project Card:
@@ -18,7 +19,7 @@ export default function ProjectCard({ project }) {
         >
             {/* Mockup Showcase Area (Transparent & Seamless) */}
             <div className="relative aspect-[16/10] overflow-hidden rounded-xl flex items-center justify-center p-2">
-                <img
+                <OptimizedImage
                     src={mockup || image}
                     alt={title}
                     loading="lazy"
