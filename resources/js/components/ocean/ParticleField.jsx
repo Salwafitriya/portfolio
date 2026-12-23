@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 
-const COUNT = 16;
+const COUNT = 7;
 
 /** Deterministic positions avoid layout jumps and keep the DOM cheap. */
 const particles = Array.from({ length: COUNT }, (_, i) => {

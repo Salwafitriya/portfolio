@@ -73,10 +73,9 @@ const projects = [
         category: 'Web Development',
         description:
             'Personnel management (HR) web application for procurement,employee feedback & complaints, and HSS Fieldwork Schedule ',
-        image: '/assets/project/simpeg/ngi 1.png',
-        mockup: '/assets/project/simpeg/ngi 1.png',
-        background: '#d8c6a0',
-        accent: '#4F67E8',
+        // Internal screenshots are withheld from public display to protect company data.
+        image: null,
+        mockup: null,
         links: {
             github: 'https://github.com/nginovasidev/sobat_hss',
         },
@@ -85,15 +84,7 @@ const projects = [
         role: 'Full Stack Developer & System Analyst',
         longDescription:
             'Sistem Informasi Kepegawaian (SIMPEG) is a web-based HR management system for PT Nusantara Global Inovasi. It manages employee data, procurement requests, performance feedback, and fieldwork schedules.',
-        documentation: [
-            '/assets/project/simpeg/detail riwayat_persetujuan revisi untuk karyawan.png',
-            '/assets/project/simpeg/aduan_detail dari karyawan.png',
-            '/assets/project/simpeg/update form dari karyawan_lampiran.png',
-            '/assets/project/simpeg/detail riwayat item dan lampiran_persetujuan revisi untuk karyawan.png',
-            '/assets/project/simpeg/staff finance up bukti form.png',
-            '/assets/project/simpeg/NGI (5).png',
-
-        ],
+        documentation: [],
     },
     {
         id: 4,

@@ -1,9 +1,10 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { FaGraduationCap, FaGlobe, FaArrowUpRightFromSquare } from 'react-icons/fa6';
+import { FaArrowUpRightFromSquare } from 'react-icons/fa6';
 import ZoneSection from '../../components/ocean/ZoneSection';
 import Reveal from '../../components/ui/Reveal';
-import CinematicText from '../../components/ui/CinematicText';
+import OptimizedImage from '../../components/ui/OptimizedImage';
+import ExpeditionPolaroid from '../../components/ocean/ExpeditionPolaroid';
 import { education, profile, navItems } from '../../data/site';
 
 const zone = navItems[1];
@@ -11,60 +12,71 @@ const zone = navItems[1];
 export default function SunlightZone() {
   return (
     <ZoneSection id={zone.id} aliases={zone.aliases} index={1} label={zone.label}>
-      <div className="zone-container grid gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:gap-16">
-        <div>
-          <Reveal as="p" className="section-eyebrow">About me · Education</Reveal>
-          <CinematicText as="h2" id="sunlight-title" className="section-title" lines={[
-            'Curiosity, systems,',
-            'and a clear line of thought.',
-          ]} />
-          <Reveal delay={120}>
-            <p className="section-lede">{profile.intro}</p>
-            <p className="section-lede !mt-4">{profile.description}</p>
-            <p className="mt-8 border-l-2 pl-5 font-serif text-lg font-medium italic" style={{ borderColor: 'var(--accent)', color: 'var(--text)' }}>
-              {profile.positioning}
-            </p>
-          </Reveal>
-        </div>
+      <h2 id="sunlight-title" className="sr-only">About and education</h2>
+      <div className="zone-container about-layout">
+        <Reveal className="about-portrait-wrap">
+          <p className="zone-stamp" aria-hidden="true">
+            <span>01 / Sunlight</span><em>field notes</em>
+          </p>
+          <figure className="about-portrait media-reveal">
+            <OptimizedImage
+              src="/assets/foto/salwa-foto.webp"
+              alt="Portrait of Salwa Fitriyatunnisa"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+          <figcaption className="about-caption">Salwa Fitriyatunnisa · Semarang, Indonesia</figcaption>
+          <div className="about-memories" aria-label="Expedition photographs from Porto">
+            <ExpeditionPolaroid
+              className="about-memory about-memory-1"
+              src="/assets/foto/activity/campuss/MAM02125.JPG"
+              alt="Polines"
+              caption="Polines"
+              note="campuss"
+              to="/assets/foto/activity/campuss/MAM02125.JPG"
+            />
+            <ExpeditionPolaroid
+              className="about-memory about-memory-2"
+              src="/assets/foto/IISMA.webp"
+              alt="IISMA students at ISEP, Porto"
+              caption="ISEP · Porto"
+              note="exchange"
+              to="/achievements/iisma-porto-global-ict"
+            />
+          </div>
+        </Reveal>
 
-        <div>
-          <Reveal as="p" className="section-eyebrow">Education &amp; international journey</Reveal>
-          <div className="education-grid !mt-6 !grid-cols-1">
-            {education.map((item, i) => (
-              <Reveal key={item.id} delay={i * 100} className="glass-card education-card">
-                <span className="inline-flex items-center gap-2 edu-type" style={{ color: 'var(--accent)' }}>
-                  {item.type === 'primary' ? <FaGraduationCap size={18} /> : <FaGlobe size={18} />}
-                  <span>{item.type === 'primary' ? 'PRIMARY EDUCATION' : 'INTERNATIONAL EDUCATION'}</span>
-                </span>
+        <div className="about-copy">
+          <p className="section-eyebrow">About</p>
+          <p className="about-intro">{profile.intro}</p>
+          <p className="about-note">{profile.description}</p>
 
-                <h3>{item.institution}</h3>
-                <p className="edu-meta">{item.period}</p>
-                <p className="edu-detail">{item.degree || item.program}</p>
-                {item.department && <p>{item.department}</p>}
-                {item.field && <p>{item.field}</p>}
-                {item.status && <p className="edu-detail" style={{ color: 'var(--accent)' }}>{item.status}</p>}
-
-                {item.gpa && (
-                  <div className="gpa-highlight" aria-label={`GPA ${item.gpa}`}>
-                    <span className="gpa-value">{item.gpa}</span>
-                    <span className="gpa-label">GPA · Cum Laude</span>
-                  </div>
-                )}
-
-                {item.honors && (
-                  <div className="honors">
-                    {item.honors.map((honor, index) => (
-                      <span className={`honor-chip ${index === 0 ? 'is-primary' : ''}`} key={honor}>{honor}</span>
-                    ))}
-                  </div>
-                )}
-
-                {item.storySlug && (
-                  <Link className="mt-5 inline-flex items-center gap-2 font-mono-tag text-[11px] font-bold uppercase tracking-wider" style={{ color: 'var(--accent)' }} to={`/achievements/${item.storySlug}`}>
-                    Explore IISMA journey <FaArrowUpRightFromSquare size={11} />
-                  </Link>
-                )}
-              </Reveal>
+          <div className="education-timeline">
+            <p className="timeline-label">Education</p>
+            {education.map((item) => (
+              <article className="timeline-entry" key={item.id}>
+                <p className="timeline-period">{item.period}</p>
+                <div className="timeline-body">
+                  <h3 className="timeline-institution">{item.institution}</h3>
+                  {(item.degree || item.program) && <p className="timeline-detail">{item.degree || item.program}</p>}
+                  {item.department && <p className="timeline-note">{item.department}</p>}
+                  {item.field && <p className="timeline-note">{item.field}</p>}
+                  {item.status && <p className="timeline-note">{item.status}</p>}
+                  {item.gpa && (
+                    <p className="timeline-gpa" aria-label={`GPA ${item.gpa}`}>
+                      <span className="timeline-gpa-value">{item.gpa}</span>
+                      <span className="timeline-gpa-label">GPA · Cum Laude</span>
+                    </p>
+                  )}
+                  {item.honors && <p className="timeline-honors">{item.honors.join(' · ')}</p>}
+                  {item.storySlug && (
+                    <Link className="timeline-link" to={`/achievements/${item.storySlug}`}>
+                      Read the IISMA story <FaArrowUpRightFromSquare size={11} aria-hidden="true" />
+                    </Link>
+                  )}
+                </div>
+              </article>
             ))}
           </div>
         </div>

@@ -10,7 +10,7 @@ const CHALLENGE_PATTERN = /root cause|debug|optimi|reliab|sustainab|identify tre
 
 function Block({ title, children }) {
   return (
-    <Reveal as="section" className="glass-card detail-block">
+    <Reveal as="section" className="detail-section">
       <h2>{title}</h2>
       {children}
     </Reveal>
@@ -30,7 +30,7 @@ export default function ExperienceDetail() {
   const lightboxItems = (item.photos || []).map((photo) => ({
     image: photo.url,
     title: item.company,
-    caption: item.role,
+    caption: photo.caption || item.role,
   }));
 
   return (
@@ -98,9 +98,20 @@ export default function ExperienceDetail() {
         {lightboxItems.length > 0 && (
           <div className="detail-gallery">
             {lightboxItems.map((photo, i) => (
-              <button key={photo.image} type="button" onClick={() => setActivePhoto(i)} className="cursor-zoom-in">
-                <OptimizedImage src={photo.image} alt={`${item.company} ${i + 1}`} loading="lazy" />
-              </button>
+              <figure key={photo.image}>
+                <button type="button" onClick={() => setActivePhoto(i)} className="cursor-zoom-in block w-full">
+                  <OptimizedImage
+                    src={photo.image}
+                    alt={photo.caption || `${item.company} documentation ${i + 1}`}
+                    loading="lazy"
+                  />
+                </button>
+                {photo.caption && (
+                  <figcaption className="mt-2 text-xs leading-relaxed" style={{ color: 'var(--text-muted)' }}>
+                    {photo.caption}
+                  </figcaption>
+                )}
+              </figure>
             ))}
           </div>
         )}

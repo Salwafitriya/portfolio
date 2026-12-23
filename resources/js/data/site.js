@@ -9,10 +9,8 @@ export const profile = {
   title: 'Data Analyst · Software Development · Enterprise Systems',
   location: 'Semarang, Indonesia',
   intro:
-    "I'm Salwa, a Computer Engineering Technology graduate who enjoys connecting technology with business needs.",
-  positioning: 'Engineering mindset. Business perspective. Data-driven solutions.',
-  description:
-    'From uncovering insights in data to building digital systems, I bring together engineering skills and business understanding to turn problems into practical solutions.',
+    "I'm Salwa. I work across software engineering and data analysis, with experience in enterprise systems, SAP consulting, and full-stack development.",
+  positioning: 'Computer Engineering Technology · Semarang, Indonesia',
 };
 
 export const contact = {
@@ -34,12 +32,12 @@ export const education = [
     id: 'polines',
     type: 'primary',
     shortName: 'POLINES',
-    institution: 'Politeknik Negeri Semarang (POLINES)',
+    institution: 'Politeknik Negeri Semarang',
     degree: "Applied Bachelor's Degree (D4) in Computer Engineering Technology",
     department: 'Electrical Engineering',
     period: '2022–2026',
     gpa: '3.96/4.00',
-    honors: ['Cum Laude', 'Best Graduate of the Electrical Engineering Department'],
+    honors: ['Cum Laude', 'Best Graduate of the Computer Engineering Technology Study Program'],
   },
   {
     id: 'iisma-porto',
@@ -67,9 +65,9 @@ export const zones = [
     short: 'Surface',
     at: 0,
     meters: 0,
-    top: '#BAE6FD',
-    bottom: '#7DD3FC',
-    glow: '#E0F2FE',
+    top: '#DDF3FC',
+    bottom: '#9DD9EF',
+    glow: '#EAF7FD',
     ink: 'dark',
   },
   {
@@ -78,9 +76,9 @@ export const zones = [
     short: 'Sunlight',
     at: 0.17,
     meters: 200,
-    top: '#7DD3FC',
-    bottom: '#38BDF8',
-    glow: '#BAE6FD',
+    top: '#9DD9EF',
+    bottom: '#479BC2',
+    glow: '#DDF3FC',
     ink: 'dark',
   },
   {
@@ -89,9 +87,9 @@ export const zones = [
     short: 'Twilight',
     at: 0.37,
     meters: 1000,
-    top: '#1D4ED8',
-    bottom: '#1E3A8A',
-    glow: '#7DD3FC',
+    top: '#479BC2',
+    bottom: '#20577C',
+    glow: '#9DD9EF',
     ink: 'light',
   },
   {
@@ -100,9 +98,9 @@ export const zones = [
     short: 'Midnight',
     at: 0.57,
     meters: 4000,
-    top: '#1E3A8A',
-    bottom: '#0B1B4D',
-    glow: '#38BDF8',
+    top: '#20577C',
+    bottom: '#102B46',
+    glow: '#479BC2',
     ink: 'light',
   },
   {
@@ -111,9 +109,9 @@ export const zones = [
     short: 'The Deep',
     at: 0.77,
     meters: 6000,
-    top: '#0B1B4D',
-    bottom: '#06122E',
-    glow: '#22D3EE',
+    top: '#102B46',
+    bottom: '#050F1D',
+    glow: '#20577C',
     ink: 'light',
   },
   {
@@ -122,9 +120,9 @@ export const zones = [
     short: 'The Abyss',
     at: 0.93,
     meters: 8000,
-    top: '#06122E',
-    bottom: '#02060F',
-    glow: '#0EA5E9',
+    top: '#050F1D',
+    bottom: '#050F1D',
+    glow: '#102B46',
     ink: 'light',
   },
 ];
@@ -143,22 +141,22 @@ export const navItems = [
 export const journeyGroups = {
   iisma: {
     title: 'IISMA — Global ICT in Porto',
-    subtitle: 'Exchange, academic exposure & cultural diplomacy',
+    subtitle: 'Semester in Porto',
     chapter: '01',
   },
   competitions: {
     title: 'Competitions & Recognition',
-    subtitle: 'Applied solutions, pitching & national stages',
+    subtitle: 'Competitions',
     chapter: '02',
   },
   scholarships: {
     title: 'Scholarships',
-    subtitle: 'Merit recognition & academic milestones',
+    subtitle: 'Scholarships',
     chapter: '03',
   },
   organizations: {
     title: 'Organizations & Community',
-    subtitle: 'Leadership, campus initiatives & applied projects',
+    subtitle: 'Community',
     chapter: '03',
   },
 };

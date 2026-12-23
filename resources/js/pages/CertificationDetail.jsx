@@ -22,11 +22,11 @@ export default function CertificationDetail() {
       title={cert.title}
       subtitle={[cert.issuer, cert.date].filter(Boolean).join(' · ')}
     >
-      <Reveal className="glass-card detail-block">
-        <OptimizedImage src={cert.image} alt={cert.title} className="w-full rounded-xl object-contain" />
+      <Reveal className="detail-section">
+        <OptimizedImage src={cert.image} alt={cert.title} className="w-full object-contain" />
         {cert.credentialUrl && (
-          <a className="btn-primary !mt-6" href={cert.credentialUrl} target="_blank" rel="noopener noreferrer">
-            Open official credential <FaArrowUpRightFromSquare size={12} />
+          <a className="editorial-link" href={cert.credentialUrl} target="_blank" rel="noopener noreferrer">
+            Open official credential <FaArrowUpRightFromSquare size={12} aria-hidden="true" />
           </a>
         )}
       </Reveal>

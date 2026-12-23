@@ -75,7 +75,7 @@ const HeroSection = () => {
         {/* "Portfolio" small label */}
         <p
           style={{
-            fontFamily: "'Poppins', sans-serif",
+            fontFamily: "'Plus Jakarta Sans', sans-serif",
             fontSize: '1.05rem',
             fontWeight: 600,
             letterSpacing: '0.06em',
@@ -99,7 +99,7 @@ const HeroSection = () => {
         >
           <span
             style={{
-              fontFamily: "'Poppins', sans-serif",
+              fontFamily: "'Plus Jakarta Sans', sans-serif",
               fontWeight: 900,
               fontSize: 'clamp(3rem, 9vw, 5.5rem)',
               color: '#111111',
@@ -189,7 +189,7 @@ const HeroSection = () => {
             href="#projects"
             id="hero-view-work-btn"
             style={{
-              fontFamily: "'Poppins', sans-serif",
+              fontFamily: "'Plus Jakarta Sans', sans-serif",
               fontSize: '0.95rem',
               fontWeight: 600,
               color: '#575454ff',
@@ -226,7 +226,7 @@ const NavLink = ({ href, children }) => (
   <a
     href={href}
     style={{
-      fontFamily: "'Poppins', sans-serif",
+      fontFamily: "'Plus Jakarta Sans', sans-serif",
       fontSize: '0.95rem',
       fontWeight: 500,
       color: '#2a2a2a',

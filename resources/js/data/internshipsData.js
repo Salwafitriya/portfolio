@@ -34,6 +34,13 @@ const internships = [
         ],
         technologies: ['SAP S/4HANA', 'SAP MM', 'Microsoft Excel'],
         softSkills: ['Analytical Thinking', 'Client Communication', 'Cross-team Collaboration', 'Attention to Detail'],
+        // Homepage excerpt: indexes into the verified arrays above (no rewritten facts).
+        homepage: {
+            highlights: [1, 2, 4],
+            skills: [0, 1, 2],
+            technologies: [0, 1],
+            preview: 0,
+        },
         photos: [
             {
                 url: '/assets/foto/internship/acn/acn 1.jpeg',
@@ -85,10 +92,13 @@ const internships = [
         ],
         technologies: ['CodeIgniter 4', 'PHP', 'MySQL', 'Bootstrap', 'JavaScript', 'Figma', 'Git', 'DBeaver'],
         softSkills: ['Problem Solving', 'Proactive Communication', 'Project Management', 'Teamwork'],
+        homepage: {
+            highlights: [0, 1, 3],
+            skills: [0, 1],
+            technologies: [0, 2, 3],
+            preview: 0,
+        },
         photos: [
-            {
-                url: '/assets/foto/internship/ngi/ngi 1.png',
-            },
             {
                 url: '/assets/foto/internship/ngi/ngi 2.jpeg',
             },
@@ -135,14 +145,20 @@ const internships = [
         ],
         technologies: ['Power BI', 'Microsoft Excel', 'QAD'],
         softSkills: ['Analytical Thinking', 'Data-Driven Decision Making', 'Integrity & Confidentiality', 'Detail-Oriented'],
+        homepage: {
+            highlights: [0, 1, 2],
+            skills: [0, 2],
+            technologies: [0, 1, 2],
+            preview: 0,
+        },
         photos: [
             {
                 url: '/assets/foto/internship/Phapros/phapros 1.jpeg',
-                caption: 'Enterprise IT collaboration and workflow evaluation at PT Phapros Tbk',
+                // caption: 'Enterprise IT collaboration and workflow evaluation at PT Phapros Tbk',
             },
             {
                 url: '/assets/foto/internship/Phapros/phapros 2.jpeg',
-                caption: 'Requirements gathering and system analysis session',
+                // caption: 'Requirements gathering and system analysis session',
             },
         ],
     },

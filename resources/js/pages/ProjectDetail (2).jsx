@@ -63,7 +63,7 @@ function ProjectDetail() {
     const docItems = documentation.map((src, i) => ({ image: src, title: `${title} — ${i + 1}` }));
 
     return (
-        <div className="min-h-screen pl-grid text-[#111] overflow-x-hidden" style={{ fontFamily: "'Poppins', sans-serif" }}>
+        <div className="min-h-screen pl-grid text-[#111] overflow-x-hidden" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
             <PlayfulStyles />
 
             {/* ── Hero ── */}

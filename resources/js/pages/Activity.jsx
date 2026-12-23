@@ -24,7 +24,7 @@ function Activity() {
     const visible = filter === 'All' ? activities : activities.filter((a) => a.category === filter);
 
     return (
-        <div id="activities" className="min-h-screen pl-grid text-[#111] dark:text-[#E2E8F0] bg-[#F5F1E8] dark:bg-[#070D20] overflow-x-hidden transition-colors duration-300" style={{ fontFamily: "'Poppins', sans-serif" }}>
+        <div id="activities" className="min-h-screen pl-grid text-[#111] dark:text-[#E2E8F0] bg-[#F5F1E8] dark:bg-[#070D20] overflow-x-hidden transition-colors duration-300" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
             <PlayfulStyles />
 
             {/* ── Header ── */}

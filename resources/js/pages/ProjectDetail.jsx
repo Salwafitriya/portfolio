@@ -4,20 +4,19 @@ import { FaGithub, FaYoutube, FaExternalLinkAlt, FaFigma } from 'react-icons/fa'
 import projects from '../data/projectsData';
 import DetailShell from '../components/DetailShell';
 import Reveal from '../components/ui/Reveal';
-import ArchitectureDiagram from '../components/ArchitectureDiagram';
 import PhotoLightbox from '../components/PhotoLightbox';
 import OptimizedImage from '../components/ui/OptimizedImage';
 
 const linkConfig = [
-  ['github', FaGithub, 'GitHub', '#1a1a2e'],
-  ['demo', FaExternalLinkAlt, 'Live demo', '#0284C7'],
-  ['youtube', FaYoutube, 'YouTube', '#CC0000'],
-  ['figma', FaFigma, 'Figma', '#7B61FF'],
+  ['github', FaGithub, 'GitHub'],
+  ['demo', FaExternalLinkAlt, 'Live demo'],
+  ['youtube', FaYoutube, 'YouTube'],
+  ['figma', FaFigma, 'Figma'],
 ];
 
 function Block({ title, children }) {
   return (
-    <Reveal as="section" className="glass-card detail-block">
+    <Reveal as="section" className="detail-section">
       <h2>{title}</h2>
       {children}
     </Reveal>
@@ -55,20 +54,18 @@ export default function ProjectDetail() {
           </div>
         </Block>
 
-        <Block title="Explore the work">
-          <div className="flex flex-wrap gap-2 !mt-0">
-            {linkConfig.map(([key, Icon, label, color]) => (
+        <Block title="Links">
+          <div className="detail-links !mt-0">
+            {linkConfig.map(([key, Icon, label]) => (
               links[key] ? (
-                <a key={key} className="btn-primary" style={{ backgroundColor: color, color: '#fff' }} href={links[key]} target="_blank" rel="noopener noreferrer">
-                  <Icon size={13} /> {label}
+                <a key={key} href={links[key]} target="_blank" rel="noopener noreferrer">
+                  <Icon size={13} aria-hidden="true" /> {label}
                 </a>
               ) : null
             ))}
           </div>
         </Block>
       </div>
-
-      <Reveal><ArchitectureDiagram project={project} /></Reveal>
 
       {documentation.length > 0 && (
         <Block title="Documentation">

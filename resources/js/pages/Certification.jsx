@@ -30,7 +30,7 @@ function Certification() {
     }));
 
     return (
-        <div id="certifications" className="min-h-screen pl-grid text-[#111] dark:text-[#E2E8F0] bg-[#F5F1E8] dark:bg-[#070D20] overflow-x-hidden transition-colors duration-300" style={{ fontFamily: "'Poppins', sans-serif" }}>
+        <div id="certifications" className="min-h-screen pl-grid text-[#111] dark:text-[#E2E8F0] bg-[#F5F1E8] dark:bg-[#070D20] overflow-x-hidden transition-colors duration-300" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
             <PlayfulStyles />
 
             {/* ── Header ── */}

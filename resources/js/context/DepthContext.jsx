@@ -82,6 +82,9 @@ export function DepthProvider({ children }) {
       root.style.setProperty('--ocean-glow', sample.glow);
       root.style.setProperty('--ray-opacity', sample.rayOpacity.toFixed(3));
       root.style.setProperty('--particle-opacity', sample.particleOpacity.toFixed(3));
+      root.style.setProperty('--parallax-slow', (next * -36).toFixed(1) + 'px');
+      root.style.setProperty('--parallax-mid', (next * -78).toFixed(1) + 'px');
+      root.style.setProperty('--parallax-fast', (next * -130).toFixed(1) + 'px');
       root.dataset.zone = sample.zone.key;
       root.dataset.ink = sample.ink;
       setState({ progress: next, ink: sample.ink });

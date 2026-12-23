@@ -40,7 +40,7 @@ export default function Contact() {
     <section
       id="contact"
       className="relative min-h-screen w-full overflow-hidden bg-[#070D20] text-white flex flex-col justify-between"
-      style={{ fontFamily: "'Poppins', sans-serif" }}
+      style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
     >
       {/* Background foto dan overlay */}
       <img

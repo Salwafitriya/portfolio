@@ -114,7 +114,7 @@ export default function Hero() {
     <section
       id="home"
       className="relative min-h-screen w-full overflow-hidden text-white"
-      style={{ fontFamily: "'Poppins', sans-serif" }}
+      style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
     >
       {/* Foto latar dan overlay */}
       <img

@@ -18,7 +18,7 @@ function List({ items }) {
 
 function Block({ title, children }) {
   return (
-    <Reveal as="section" className="glass-card detail-block">
+    <Reveal as="section" className="detail-section">
       <h2>{title}</h2>
       {children}
     </Reveal>

@@ -99,7 +99,7 @@ function Internship() {
         <div
             id="experience"
             className="min-h-screen bg-[#F5F1E8] dark:bg-[#070D20] text-[#141B2D] dark:text-[#E2E8F0] overflow-x-hidden transition-colors duration-300"
-            style={{ fontFamily: "'Poppins', sans-serif" }}
+            style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
         >
             <PlayfulStyles />
 

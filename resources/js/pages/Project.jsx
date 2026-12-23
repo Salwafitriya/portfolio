@@ -20,7 +20,7 @@ function Projects() {
         <section
             id="projects"
             className="min-h-screen bg-[#F5F1E8] dark:bg-[#070D20] text-[#141B2D] dark:text-[#E2E8F0] transition-colors duration-300"
-            style={{ fontFamily: "'Poppins', sans-serif" }}
+            style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
         >
             <div className="max-w-6xl mx-auto px-4 sm:px-8 lg:px-12 py-12 pb-24">
 

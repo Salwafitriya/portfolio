@@ -19,7 +19,7 @@ export default function JourneyCluster({ index, label, title, subtitle, story, r
 
       {story && (
         <Reveal delay={80} className="editorial-hero">
-          <Link className="editorial-hero-media" to={`/achievements/${story.slug || story.id}`} aria-label={story.title}>
+          <Link className="editorial-hero-media media-reveal" to={`/achievements/${story.slug || story.id}`} aria-label={story.title}>
             <OptimizedImage src={story.image} alt="Porto skyline along the Douro River during IISMA" loading="lazy" />
           </Link>
           <div className="editorial-hero-copy">

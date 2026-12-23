@@ -1,6 +1,5 @@
 import React, { Suspense, lazy, useEffect, useState } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
-import { AnimatePresence, motion } from 'framer-motion';
 import HeaderNavbar from '../components/HeaderNavbar';
 import CommandPalette from '../components/CommandPalette';
 import OceanBackdrop from '../components/ocean/OceanBackdrop';
@@ -24,7 +23,7 @@ const Library = lazy(() => import('./Library'));
 
 const RouteFallback = () => (
   <div className="flex min-h-screen items-center justify-center font-mono-tag text-xs" style={{ color: 'var(--accent)' }}>
-    Descending…
+    Loading…
   </div>
 );
 
@@ -76,32 +75,24 @@ export default function App() {
       <CommandPalette isOpen={cmdOpen} onClose={() => setCmdOpen(false)} />
 
       <div id="main-content">
-        <AnimatePresence mode="wait" initial={false}>
-          <motion.div
-            key={location.pathname}
-            initial={{ opacity: 0, y: isSurface ? 0 : 8 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: isSurface ? 0 : -8 }}
-            transition={{ duration: isSurface ? 0.12 : 0.32, ease: 'easeOut' }}
-          >
-            <Suspense fallback={<RouteFallback />}>
-              <Routes location={location}>
-                <Route path="/" element={<PortfolioPage />} />
-                <Route path="/internship" element={<div className="app-shell"><HeaderNavbar /><TwilightZone /></div>} />
-                <Route path="/experiences/:slug" element={<ExperienceDetail />} />
-                <Route path="/projects/:slug" element={<ProjectDetail />} />
-                <Route path="/certifications" element={<Certifications />} />
-                <Route path="/certifications/:slug" element={<CertificationDetail />} />
-                <Route path="/activities" element={<Achievements />} />
-                <Route path="/activities/:slug" element={<ActivityDetail />} />
-                <Route path="/achievements" element={<Achievements />} />
-                <Route path="/achievements/:slug" element={<ActivityDetail />} />
-                <Route path="/library" element={<Library />} />
-                <Route path="*" element={<PortfolioPage />} />
-              </Routes>
-            </Suspense>
-          </motion.div>
-        </AnimatePresence>
+        <div key={location.pathname} className={isSurface ? 'route-enter route-enter-fast' : 'route-enter'}>
+          <Suspense fallback={<RouteFallback />}>
+            <Routes location={location}>
+              <Route path="/" element={<PortfolioPage />} />
+              <Route path="/internship" element={<div className="app-shell"><HeaderNavbar /><TwilightZone /></div>} />
+              <Route path="/experiences/:slug" element={<ExperienceDetail />} />
+              <Route path="/projects/:slug" element={<ProjectDetail />} />
+              <Route path="/certifications" element={<Certifications />} />
+              <Route path="/certifications/:slug" element={<CertificationDetail />} />
+              <Route path="/activities" element={<Achievements />} />
+              <Route path="/activities/:slug" element={<ActivityDetail />} />
+              <Route path="/achievements" element={<Achievements />} />
+              <Route path="/achievements/:slug" element={<ActivityDetail />} />
+              <Route path="/library" element={<Library />} />
+              <Route path="*" element={<PortfolioPage />} />
+            </Routes>
+          </Suspense>
+        </div>
       </div>
     </>
   );

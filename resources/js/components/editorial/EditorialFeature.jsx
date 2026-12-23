@@ -19,7 +19,7 @@ export default function EditorialFeature({
 }) {
   return (
     <Reveal className={`editorial-feature ${reverse ? 'is-reversed' : ''}`}>
-      <Link className="editorial-media" to={to} aria-label={title}>
+      <Link className="editorial-media media-reveal" to={to} aria-label={title}>
         <OptimizedImage src={image} alt={imageAlt || title} loading="lazy" />
       </Link>
       <div className="editorial-copy">

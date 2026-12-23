@@ -10,9 +10,9 @@
     <meta property="og:title" content="Beyond the Surface — Salwa Fitriya" />
     <meta property="og:description" content="An immersive portfolio journey through software development, enterprise systems, business analysis and data analytics." />
     <link rel="icon" type="image/png" href="{{ asset('icon4.png') }}" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600;1,9..144,700&family=Poppins:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="preload" href="{{ asset('fonts/plus-jakarta-sans-variable.woff2') }}" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="{{ asset('fonts/lawraise-latin.woff2') }}" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="{{ asset('fonts/barlow-condensed-800-latin.woff2') }}" as="font" type="font/woff2" crossorigin />
     @viteReactRefresh
     @vite(['resources/js/app.jsx'])
 </head>

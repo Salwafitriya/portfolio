@@ -9,6 +9,7 @@ const yearOf = (date = '') => date.match(/\d{4}/)?.[0] || '';
 /** Numbered editorial credential index with an interactive preview. */
 export default function CredentialIndex({ items, showFilters = true }) {
   const [filter, setFilter] = useState('All');
+  const [query, setQuery] = useState('');
   const [selectedId, setSelectedId] = useState(items[0]?.id ?? null);
   const [expanded, setExpanded] = useState(null);
   const [previewOpen, setPreviewOpen] = useState(null);
@@ -17,7 +18,14 @@ export default function CredentialIndex({ items, showFilters = true }) {
     () => ['All', ...Array.from(new Set(items.map((c) => c.category).filter(Boolean)))],
     [items]
   );
-  const visible = filter === 'All' ? items : items.filter((c) => c.category === filter);
+  const visible = useMemo(() => {
+    const term = query.trim().toLowerCase();
+    return items.filter((c) => {
+      const inCategory = filter === 'All' || c.category === filter;
+      const matches = !term || [c.title, c.issuer, c.category, c.date].filter(Boolean).join(' ').toLowerCase().includes(term);
+      return inCategory && matches;
+    });
+  }, [items, filter, query]);
   const active = visible.find((c) => c.id === selectedId) || visible[0];
 
   const lightboxItems = visible.map((c) => ({
@@ -30,21 +38,31 @@ export default function CredentialIndex({ items, showFilters = true }) {
 
   return (
     <div className="credential-index">
-      {showFilters && categories.length > 2 && (
-        <div className="credential-filters" role="group" aria-label="Filter credentials">
-          {categories.map((name) => (
-            <button
-              key={name}
-              type="button"
-              className={`credential-filter ${filter === name ? 'is-active' : ''}`}
-              aria-pressed={filter === name}
-              onClick={() => { setFilter(name); setExpanded(null); }}
-            >
-              {name}
-            </button>
-          ))}
-        </div>
-      )}
+      <div className="credential-toolbar">
+        {showFilters && categories.length > 2 && (
+          <div className="credential-filters" role="group" aria-label="Filter credentials">
+            {categories.map((name) => (
+              <button
+                key={name}
+                type="button"
+                className={`credential-filter ${filter === name ? 'is-active' : ''}`}
+                aria-pressed={filter === name}
+                onClick={() => { setFilter(name); setExpanded(null); }}
+              >
+                {name}
+              </button>
+            ))}
+          </div>
+        )}
+        <input
+          type="search"
+          className="credential-search"
+          aria-label="Search credentials"
+          placeholder="Search credentials"
+          value={query}
+          onChange={(e) => { setQuery(e.target.value); setExpanded(null); }}
+        />
+      </div>
 
       <div className="credential-split">
         <ol className="credential-list">

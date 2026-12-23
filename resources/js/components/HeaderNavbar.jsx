@@ -115,8 +115,8 @@ export default function HeaderNavbar({ onOpenCommand }) {
             </button>
             {cvOpen && (
               <div className="navbar-drawer absolute right-0 mt-2 w-52 rounded-2xl border p-2 shadow-xl" onMouseLeave={() => setCvOpen(false)}>
-                <a href={cvUrl} target="_blank" rel="noopener noreferrer" className="block rounded-xl px-3 py-2.5 text-xs hover:opacity-70">📄 Curriculum Vitae (PDF)</a>
-                <a href={contact.linkedin.href} target="_blank" rel="noopener noreferrer" className="block rounded-xl px-3 py-2.5 text-xs hover:opacity-70">🔗 LinkedIn Profile</a>
+                <a href={cvUrl} target="_blank" rel="noopener noreferrer" className="block rounded-xl px-3 py-2.5 text-xs hover:opacity-70">Curriculum Vitae (PDF)</a>
+                <a href={contact.linkedin.href} target="_blank" rel="noopener noreferrer" className="block rounded-xl px-3 py-2.5 text-xs hover:opacity-70">LinkedIn Profile</a>
               </div>
             )}
           </div>

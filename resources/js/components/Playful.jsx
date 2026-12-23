@@ -17,10 +17,8 @@ export const PALETTE = {
 export const CYCLE = ['#FFFFFF', '#FAF7F0', '#FFFFFF', '#FAF7F0'];
 
 const css = `
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600;1,9..144,700&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600;700;800&display=swap');
-
-.pl-serif { font-family: 'Fraunces', Georgia, serif; }
-.pl-mono  { font-family: 'Space Mono', ui-monospace, monospace; }
+.pl-serif { font-family: var(--font-sans); }
+.pl-mono  { font-family: var(--font-mono); }
 
 /* Kertas ivory bertekstur halus */
 .pl-grid {
